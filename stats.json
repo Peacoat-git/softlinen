@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-28T14:41:24.554645+00:00",
+  "generated_at": "2026-11-28T23:03:32.844332+00:00",
   "period": {
     "start": "2026-11-01",
     "end": "2026-11-28"
   },
   "totals": {
-    "revenue": 3.62,
-    "page_views": 747962,
-    "page_views_alltime": 2558758,
-    "visits": 747962,
-    "articles": 2306,
+    "revenue": 3.65,
+    "page_views": 755767,
+    "page_views_alltime": 2566563,
+    "visits": 755767,
+    "articles": 2307,
     "videos": 172,
     "channels": 14,
-    "yt_views": 2034,
+    "yt_views": 2039,
     "sites": 15
   },
   "adsense_connected": true,
@@ -36,7 +36,7 @@
       "color": "#f59e0b",
       "niche": "Medicare & senior health",
       "rpm_est": "12-18",
-      "articles": 166,
+      "articles": 167,
       "article_titles": [
         "Aco Copay Waivers Original Medicare May Soon Cost Less At The Doctor",
         "Ai Prior Auth In Original Medicare What Wiser Has Done So Far",
@@ -290,9 +290,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 55724,
-        "visits": 55724,
-        "unique_visitors": 30265,
+        "page_views": 56574,
+        "visits": 56574,
+        "unique_visitors": 30884,
         "daily": [
           {
             "date": "2026-11-01",
@@ -404,7 +404,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 773
+            "pageViews": 1623
           }
         ]
       },
@@ -465,15 +465,15 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 55724
+          "pageViews": 56574
         }
       ],
       "adsense": {
-        "revenue": 3.63,
-        "impressions": 852,
+        "revenue": 3.66,
+        "impressions": 861,
         "clicks": 10,
-        "page_views": 231,
-        "rpm": 15.71
+        "page_views": 238,
+        "rpm": 15.38
       },
       "yt_total_views": 23,
       "video_count": 19
@@ -797,7 +797,7 @@
       "cloudflare": {
         "page_views": 42689,
         "visits": 42689,
-        "unique_visitors": 21290,
+        "unique_visitors": 21510,
         "daily": [
           {
             "date": "2026-11-01",
@@ -1190,9 +1190,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 45832,
-        "visits": 45832,
-        "unique_visitors": 24009,
+        "page_views": 46794,
+        "visits": 46794,
+        "unique_visitors": 24559,
         "daily": [
           {
             "date": "2026-11-01",
@@ -1304,7 +1304,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 1045
+            "pageViews": 2007
           }
         ]
       },
@@ -1365,14 +1365,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 45832
+          "pageViews": 46794
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 35,
+        "page_views": 37,
         "rpm": 0.0
       },
       "yt_total_views": 374,
@@ -1529,9 +1529,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 46760,
-        "visits": 46760,
-        "unique_visitors": 25520,
+        "page_views": 47239,
+        "visits": 47239,
+        "unique_visitors": 25720,
         "daily": [
           {
             "date": "2026-11-01",
@@ -1643,7 +1643,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 486
+            "pageViews": 965
           }
         ]
       },
@@ -1704,7 +1704,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 46760
+          "pageViews": 47239
         }
       ],
       "adsense": {
@@ -1956,9 +1956,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 44496,
-        "visits": 44496,
-        "unique_visitors": 21506,
+        "page_views": 45081,
+        "visits": 45081,
+        "unique_visitors": 21720,
         "daily": [
           {
             "date": "2026-11-01",
@@ -2070,7 +2070,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 624
+            "pageViews": 1209
           }
         ]
       },
@@ -2131,7 +2131,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 44496
+          "pageViews": 45081
         }
       ],
       "adsense": {
@@ -2295,9 +2295,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 47241,
-        "visits": 47241,
-        "unique_visitors": 22122,
+        "page_views": 47574,
+        "visits": 47574,
+        "unique_visitors": 22294,
         "daily": [
           {
             "date": "2026-11-01",
@@ -2409,7 +2409,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 374
+            "pageViews": 707
           }
         ]
       },
@@ -2470,14 +2470,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 47241
+          "pageViews": 47574
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 61,
+        "page_views": 62,
         "rpm": 0.0
       },
       "yt_total_views": 5,
@@ -2602,9 +2602,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 50839,
-        "visits": 50839,
-        "unique_visitors": 29023,
+        "page_views": 51442,
+        "visits": 51442,
+        "unique_visitors": 29208,
         "daily": [
           {
             "date": "2026-11-01",
@@ -2716,7 +2716,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 561
+            "pageViews": 1164
           }
         ]
       },
@@ -2777,7 +2777,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 50839
+          "pageViews": 51442
         }
       ],
       "adsense": {
@@ -2931,9 +2931,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 59130,
-        "visits": 59130,
-        "unique_visitors": 42281,
+        "page_views": 59561,
+        "visits": 59561,
+        "unique_visitors": 42576,
         "daily": [
           {
             "date": "2026-11-01",
@@ -3045,7 +3045,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 554
+            "pageViews": 985
           }
         ]
       },
@@ -3106,14 +3106,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 59130
+          "pageViews": 59561
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 284,
+        "page_views": 290,
         "rpm": 0.0
       },
       "yt_total_views": 192,
@@ -3260,9 +3260,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 50682,
-        "visits": 50682,
-        "unique_visitors": 25054,
+        "page_views": 51069,
+        "visits": 51069,
+        "unique_visitors": 25267,
         "daily": [
           {
             "date": "2026-11-01",
@@ -3374,7 +3374,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 832
+            "pageViews": 1219
           }
         ]
       },
@@ -3435,7 +3435,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 50682
+          "pageViews": 51069
         }
       ],
       "adsense": {
@@ -3677,9 +3677,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 45979,
-        "visits": 45979,
-        "unique_visitors": 24604,
+        "page_views": 46338,
+        "visits": 46338,
+        "unique_visitors": 24905,
         "daily": [
           {
             "date": "2026-11-01",
@@ -3791,7 +3791,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 427
+            "pageViews": 786
           }
         ]
       },
@@ -3852,14 +3852,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 45979
+          "pageViews": 46338
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 239,
+        "page_views": 250,
         "rpm": 0.0
       },
       "yt_total_views": 13,
@@ -3947,18 +3947,18 @@
           "standard_id": "0ZXQavMDTuk",
           "standard_url": "https://www.youtube.com/watch?v=0ZXQavMDTuk",
           "shorts_stats": {
-            "views": 144,
+            "views": 146,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
           "standard_stats": {
-            "views": 195,
+            "views": 198,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
-          "total_views": 339
+          "total_views": 344
         },
         {
           "shorts_id": "I10o8EFJnnw",
@@ -3984,9 +3984,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 40998,
-        "visits": 40998,
-        "unique_visitors": 16299,
+        "page_views": 41392,
+        "visits": 41392,
+        "unique_visitors": 16546,
         "daily": [
           {
             "date": "2026-11-01",
@@ -4098,7 +4098,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 480
+            "pageViews": 874
           }
         ]
       },
@@ -4159,7 +4159,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 40998
+          "pageViews": 41392
         }
       ],
       "adsense": {
@@ -4169,7 +4169,7 @@
         "page_views": 26,
         "rpm": 0.0
       },
-      "yt_total_views": 500,
+      "yt_total_views": 505,
       "video_count": 6
     },
     {
@@ -4313,9 +4313,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 52931,
-        "visits": 52931,
-        "unique_visitors": 115956,
+        "page_views": 53436,
+        "visits": 53436,
+        "unique_visitors": 117846,
         "daily": [
           {
             "date": "2026-11-01",
@@ -4427,7 +4427,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 590
+            "pageViews": 1095
           }
         ]
       },
@@ -4488,14 +4488,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 52931
+          "pageViews": 53436
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 177,
+        "page_views": 182,
         "rpm": 0.0
       },
       "yt_total_views": 72,
@@ -4533,9 +4533,9 @@
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 49007,
-        "visits": 49007,
-        "unique_visitors": 38334,
+        "page_views": 49847,
+        "visits": 49847,
+        "unique_visitors": 38922,
         "daily": [
           {
             "date": "2026-11-01",
@@ -4647,7 +4647,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 920
+            "pageViews": 1760
           }
         ]
       },
@@ -4708,14 +4708,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 49007
+          "pageViews": 49847
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 418,
+        "page_views": 432,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -4840,9 +4840,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 61493,
-        "visits": 61493,
-        "unique_visitors": 88789,
+        "page_views": 61996,
+        "visits": 61996,
+        "unique_visitors": 89177,
         "daily": [
           {
             "date": "2026-11-01",
@@ -4954,7 +4954,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 712
+            "pageViews": 1215
           }
         ]
       },
@@ -5015,14 +5015,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 61493
+          "pageViews": 61996
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 454,
+        "page_views": 474,
         "rpm": 0.0
       },
       "yt_total_views": 40,
@@ -5125,9 +5125,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 54161,
-        "visits": 54161,
-        "unique_visitors": 25985,
+        "page_views": 54735,
+        "visits": 54735,
+        "unique_visitors": 26359,
         "daily": [
           {
             "date": "2026-11-01",
@@ -5239,7 +5239,7 @@
           },
           {
             "date": "2026-11-28",
-            "pageViews": 1503
+            "pageViews": 2077
           }
         ]
       },
@@ -5300,7 +5300,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 54161
+          "pageViews": 54735
         }
       ],
       "adsense": {

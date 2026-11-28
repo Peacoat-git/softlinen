@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T17:09:50.041Z",
+  "updatedAt": "2026-11-28T17:07:07.918Z",
   "games": [
     {
       "name": "Beams",
@@ -27,8 +27,8 @@
           "runwayDays": 729
         }
       ],
-      "health": "failing",
-      "healthCheckedAt": "2026-11-27T17:09:50.040Z"
+      "health": "ok",
+      "healthCheckedAt": "2026-11-28T17:07:07.917Z"
     }
   ]
 }
