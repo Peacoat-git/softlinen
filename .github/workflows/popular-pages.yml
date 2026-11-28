@@ -1,0 +1,26 @@
+name: Popular pages (Search Console to site data)
+
+# Weekly, every template site: Google Search clicks and impressions per page (90 days) into data/popular.json
+# in the site repo, which orders each site's homepage, related links and sidebar. Commits only when scores change.
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'   # Mondays 09:00 UTC
+  workflow_dispatch:
+
+jobs:
+  popular:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Refresh data/popular.json on each site
+        env:
+          GOOGLE_CLIENT_ID:     ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          GH_TOKEN:             ${{ secrets.PIPELINE_TOKEN }}
+        run: python popular_pages.py
