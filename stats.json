@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-29T14:41:42.349004+00:00",
+  "generated_at": "2026-11-29T23:26:55.142924+00:00",
   "period": {
     "start": "2026-11-01",
     "end": "2026-11-29"
   },
   "totals": {
-    "revenue": 3.74,
-    "page_views": 767847,
-    "page_views_alltime": 2578643,
-    "visits": 767847,
-    "articles": 2306,
+    "revenue": 3.85,
+    "page_views": 775360,
+    "page_views_alltime": 2586156,
+    "visits": 775360,
+    "articles": 2307,
     "videos": 172,
     "channels": 14,
-    "yt_views": 2048,
+    "yt_views": 2050,
     "sites": 15
   },
   "adsense_connected": true,
@@ -36,7 +36,7 @@
       "color": "#f59e0b",
       "niche": "Medicare & senior health",
       "rpm_est": "12-18",
-      "articles": 167,
+      "articles": 168,
       "article_titles": [
         "Aco Copay Waivers Original Medicare May Soon Cost Less At The Doctor",
         "Ai Prior Auth In Original Medicare What Wiser Has Done So Far",
@@ -290,9 +290,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 57468,
-        "visits": 57468,
-        "unique_visitors": 31706,
+        "page_views": 58194,
+        "visits": 58194,
+        "unique_visitors": 32016,
         "daily": [
           {
             "date": "2026-11-01",
@@ -408,7 +408,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 857
+            "pageViews": 1583
           }
         ]
       },
@@ -469,15 +469,15 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 57468
+          "pageViews": 58194
         }
       ],
       "adsense": {
-        "revenue": 3.75,
-        "impressions": 900,
-        "clicks": 11,
-        "page_views": 246,
-        "rpm": 15.24
+        "revenue": 3.86,
+        "impressions": 942,
+        "clicks": 12,
+        "page_views": 251,
+        "rpm": 15.38
       },
       "yt_total_views": 23,
       "video_count": 19
@@ -801,7 +801,7 @@
       "cloudflare": {
         "page_views": 42689,
         "visits": 42689,
-        "unique_visitors": 21872,
+        "unique_visitors": 22058,
         "daily": [
           {
             "date": "2026-11-01",
@@ -1198,9 +1198,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 48182,
-        "visits": 48182,
-        "unique_visitors": 25775,
+        "page_views": 49173,
+        "visits": 49173,
+        "unique_visitors": 26248,
         "daily": [
           {
             "date": "2026-11-01",
@@ -1316,7 +1316,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 1288
+            "pageViews": 2279
           }
         ]
       },
@@ -1377,14 +1377,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 48182
+          "pageViews": 49173
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 38,
+        "page_views": 39,
         "rpm": 0.0
       },
       "yt_total_views": 374,
@@ -1504,7 +1504,7 @@
           "standard_id": "9wb5OVP2KiU",
           "standard_url": "https://www.youtube.com/watch?v=9wb5OVP2KiU",
           "shorts_stats": {
-            "views": 3,
+            "views": 4,
             "likes": 0,
             "comments": 0,
             "title": "Insurance AI Is Auto-Denying Whiplash Claims in 2026 (Former Adjuster Explains)"
@@ -1515,7 +1515,7 @@
             "comments": 0,
             "title": "Insurance AI Is Auto-Denying Whiplash Claims in 2026 (Former Adjuster Explains)"
           },
-          "total_views": 5
+          "total_views": 6
         },
         {
           "shorts_id": "7okFwCII21A",
@@ -1541,9 +1541,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 47923,
-        "visits": 47923,
-        "unique_visitors": 26501,
+        "page_views": 48407,
+        "visits": 48407,
+        "unique_visitors": 26627,
         "daily": [
           {
             "date": "2026-11-01",
@@ -1659,7 +1659,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 608
+            "pageViews": 1092
           }
         ]
       },
@@ -1720,7 +1720,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 47923
+          "pageViews": 48407
         }
       ],
       "adsense": {
@@ -1730,7 +1730,7 @@
         "page_views": 28,
         "rpm": 0.0
       },
-      "yt_total_views": 32,
+      "yt_total_views": 33,
       "video_count": 11
     },
     {
@@ -1972,9 +1972,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 45887,
-        "visits": 45887,
-        "unique_visitors": 22422,
+        "page_views": 46472,
+        "visits": 46472,
+        "unique_visitors": 22737,
         "daily": [
           {
             "date": "2026-11-01",
@@ -2090,7 +2090,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 783
+            "pageViews": 1368
           }
         ]
       },
@@ -2151,7 +2151,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 45887
+          "pageViews": 46472
         }
       ],
       "adsense": {
@@ -2315,9 +2315,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 48100,
-        "visits": 48100,
-        "unique_visitors": 22829,
+        "page_views": 48495,
+        "visits": 48495,
+        "unique_visitors": 23083,
         "daily": [
           {
             "date": "2026-11-01",
@@ -2433,7 +2433,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 503
+            "pageViews": 898
           }
         ]
       },
@@ -2494,14 +2494,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 48100
+          "pageViews": 48495
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 64,
+        "page_views": 66,
         "rpm": 0.0
       },
       "yt_total_views": 5,
@@ -2626,9 +2626,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 52012,
-        "visits": 52012,
-        "unique_visitors": 29749,
+        "page_views": 52622,
+        "visits": 52622,
+        "unique_visitors": 29949,
         "daily": [
           {
             "date": "2026-11-01",
@@ -2744,7 +2744,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 544
+            "pageViews": 1154
           }
         ]
       },
@@ -2805,7 +2805,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 52012
+          "pageViews": 52622
         }
       ],
       "adsense": {
@@ -2884,12 +2884,12 @@
             "title": "Why Your Dog's Cough Sounds Like Choking (But Isn't)"
           },
           "standard_stats": {
-            "views": 60,
+            "views": 57,
             "likes": 0,
             "comments": 0,
             "title": "Why Your Dog's Cough Sounds Like Choking (But Isn't)"
           },
-          "total_views": 160
+          "total_views": 157
         },
         {
           "shorts_id": "NCQJLVjEERc",
@@ -2959,9 +2959,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 60423,
-        "visits": 60423,
-        "unique_visitors": 43394,
+        "page_views": 60819,
+        "visits": 60819,
+        "unique_visitors": 43698,
         "daily": [
           {
             "date": "2026-11-01",
@@ -3077,7 +3077,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 828
+            "pageViews": 1224
           }
         ]
       },
@@ -3138,17 +3138,17 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 60423
+          "pageViews": 60819
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 304,
+        "page_views": 313,
         "rpm": 0.0
       },
-      "yt_total_views": 198,
+      "yt_total_views": 195,
       "video_count": 10
     },
     {
@@ -3292,9 +3292,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 51575,
-        "visits": 51575,
-        "unique_visitors": 25647,
+        "page_views": 51973,
+        "visits": 51973,
+        "unique_visitors": 25901,
         "daily": [
           {
             "date": "2026-11-01",
@@ -3410,7 +3410,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 481
+            "pageViews": 879
           }
         ]
       },
@@ -3471,7 +3471,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 51575
+          "pageViews": 51973
         }
       ],
       "adsense": {
@@ -3713,9 +3713,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 46893,
-        "visits": 46893,
-        "unique_visitors": 25513,
+        "page_views": 47252,
+        "visits": 47252,
+        "unique_visitors": 25825,
         "daily": [
           {
             "date": "2026-11-01",
@@ -3831,7 +3831,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 530
+            "pageViews": 889
           }
         ]
       },
@@ -3892,14 +3892,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 46893
+          "pageViews": 47252
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 261,
+        "page_views": 273,
         "rpm": 0.0
       },
       "yt_total_views": 13,
@@ -3987,18 +3987,18 @@
           "standard_id": "0ZXQavMDTuk",
           "standard_url": "https://www.youtube.com/watch?v=0ZXQavMDTuk",
           "shorts_stats": {
-            "views": 146,
+            "views": 147,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
           "standard_stats": {
-            "views": 201,
+            "views": 204,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
-          "total_views": 347
+          "total_views": 351
         },
         {
           "shorts_id": "I10o8EFJnnw",
@@ -4024,9 +4024,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 41889,
-        "visits": 41889,
-        "unique_visitors": 17125,
+        "page_views": 42195,
+        "visits": 42195,
+        "unique_visitors": 17332,
         "daily": [
           {
             "date": "2026-11-01",
@@ -4142,7 +4142,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 473
+            "pageViews": 779
           }
         ]
       },
@@ -4203,7 +4203,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 41889
+          "pageViews": 42195
         }
       ],
       "adsense": {
@@ -4213,7 +4213,7 @@
         "page_views": 27,
         "rpm": 0.0
       },
-      "yt_total_views": 508,
+      "yt_total_views": 512,
       "video_count": 6
     },
     {
@@ -4357,9 +4357,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 55303,
-        "visits": 55303,
-        "unique_visitors": 120438,
+        "page_views": 55860,
+        "visits": 55860,
+        "unique_visitors": 121324,
         "daily": [
           {
             "date": "2026-11-01",
@@ -4475,7 +4475,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 1818
+            "pageViews": 2375
           }
         ]
       },
@@ -4536,14 +4536,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 55303
+          "pageViews": 55860
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 188,
+        "page_views": 195,
         "rpm": 0.0
       },
       "yt_total_views": 72,
@@ -4581,9 +4581,9 @@
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 51268,
-        "visits": 51268,
-        "unique_visitors": 40079,
+        "page_views": 52080,
+        "visits": 52080,
+        "unique_visitors": 40664,
         "daily": [
           {
             "date": "2026-11-01",
@@ -4699,7 +4699,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 1358
+            "pageViews": 2170
           }
         ]
       },
@@ -4760,14 +4760,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 51268
+          "pageViews": 52080
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 446,
+        "page_views": 465,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -4892,9 +4892,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 62802,
-        "visits": 62802,
-        "unique_visitors": 89979,
+        "page_views": 63214,
+        "visits": 63214,
+        "unique_visitors": 90381,
         "daily": [
           {
             "date": "2026-11-01",
@@ -5010,7 +5010,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 751
+            "pageViews": 1163
           }
         ]
       },
@@ -5071,14 +5071,14 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 62802
+          "pageViews": 63214
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 485,
+        "page_views": 493,
         "rpm": 0.0
       },
       "yt_total_views": 40,
@@ -5181,9 +5181,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 55433,
-        "visits": 55433,
-        "unique_visitors": 27152,
+        "page_views": 55915,
+        "visits": 55915,
+        "unique_visitors": 27530,
         "daily": [
           {
             "date": "2026-11-01",
@@ -5299,7 +5299,7 @@
           },
           {
             "date": "2026-11-29",
-            "pageViews": 667
+            "pageViews": 1149
           }
         ]
       },
@@ -5360,7 +5360,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 55433
+          "pageViews": 55915
         }
       ],
       "adsense": {
