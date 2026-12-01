@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-30T17:40:03.523105+00:00",
+  "generated_at": "2026-12-01T08:02:02.061169+00:00",
   "period": {
-    "start": "2026-11-01",
-    "end": "2026-11-30"
+    "start": "2026-12-01",
+    "end": "2026-12-01"
   },
   "totals": {
-    "revenue": 3.96,
-    "page_views": 796570,
-    "page_views_alltime": 2607366,
-    "visits": 796570,
-    "articles": 2307,
+    "revenue": 4.13,
+    "page_views": 11092,
+    "page_views_alltime": 2624664,
+    "visits": 11092,
+    "articles": 2308,
     "videos": 172,
     "channels": 14,
-    "yt_views": 2052,
+    "yt_views": 2058,
     "sites": 15
   },
   "adsense_connected": true,
@@ -36,7 +36,7 @@
       "color": "#f59e0b",
       "niche": "Medicare & senior health",
       "rpm_est": "12-18",
-      "articles": 168,
+      "articles": 169,
       "article_titles": [
         "Aco Copay Waivers Original Medicare May Soon Cost Less At The Doctor",
         "Ai Prior Auth In Original Medicare What Wiser Has Done So Far",
@@ -290,129 +290,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 60106,
-        "visits": 60106,
-        "unique_visitors": 32814,
+        "page_views": 1186,
+        "visits": 1186,
+        "unique_visitors": 330,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 1068
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 785
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 945
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 1030
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 2589
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1890
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1498
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1733
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1375
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 1756
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 4080
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 2339
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 1806
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 2094
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 1897
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 2120
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 1898
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1684
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 1679
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 2254
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 2892
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 2070
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 3441
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2968
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2709
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1750
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 2601
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 1660
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 1603
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 1892
+            "date": "2026-12-01",
+            "pageViews": 1186
           }
         ]
       },
@@ -473,15 +357,19 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 60106
+          "pageViews": 60982
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 1186
         }
       ],
       "adsense": {
-        "revenue": 3.97,
-        "impressions": 976,
+        "revenue": 4.14,
+        "impressions": 1030,
         "clicks": 13,
-        "page_views": 259,
-        "rpm": 15.33
+        "page_views": 271,
+        "rpm": 15.28
       },
       "yt_total_views": 23,
       "video_count": 19
@@ -803,128 +691,12 @@
         }
       ],
       "cloudflare": {
-        "page_views": 42689,
-        "visits": 42689,
-        "unique_visitors": 22549,
+        "page_views": 0,
+        "visits": 0,
+        "unique_visitors": 189,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 860
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 695
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 1337
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 653
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 713
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 814
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 946
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1296
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1964
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 1532
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 3589
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 2347
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 1130
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 1122
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 1394
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 2603
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 2046
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1338
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 868
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 1228
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 1438
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 1462
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 3633
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2642
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2406
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1715
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 918
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 0
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 0
-          },
-          {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "pageViews": 0
           }
         ]
@@ -987,6 +759,10 @@
         {
           "month": "2026-11",
           "pageViews": 42689
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 0
         }
       ],
       "adsense": {
@@ -1206,129 +982,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 52043,
-        "visits": 52043,
-        "unique_visitors": 27195,
+        "page_views": 1286,
+        "visits": 1286,
+        "unique_visitors": 478,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 1578
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 1393
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 950
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 1654
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 921
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1492
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1091
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1618
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1017
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 890
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 2487
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 3847
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 905
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 1231
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 974
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 1836
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 2222
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1092
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 1130
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 1855
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 1776
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 1537
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 3806
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2378
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2482
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1062
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 1563
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 2107
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 2309
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 2840
+            "date": "2026-12-01",
+            "pageViews": 1286
           }
         ]
       },
@@ -1389,14 +1049,18 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 52043
+          "pageViews": 52729
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 1286
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 41,
+        "page_views": 46,
         "rpm": 0.0
       },
       "yt_total_views": 375,
@@ -1553,129 +1217,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 49956,
-        "visits": 49956,
-        "unique_visitors": 26960,
+        "page_views": 900,
+        "visits": 900,
+        "unique_visitors": 122,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 802
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 1090
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 1166
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 1035
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 1193
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1551
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1598
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1465
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 2514
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 956
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 3135
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 3069
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 1382
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 912
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 1725
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 2428
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 2227
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1081
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 1175
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 1866
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 1600
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 1599
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 4253
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2251
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2245
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 961
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 995
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 1041
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 1138
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 1503
+            "date": "2026-12-01",
+            "pageViews": 900
           }
         ]
       },
@@ -1736,14 +1284,18 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 49956
+          "pageViews": 50357
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 900
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 29,
+        "page_views": 30,
         "rpm": 0.0
       },
       "yt_total_views": 33,
@@ -1988,129 +1540,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 48075,
-        "visits": 48075,
-        "unique_visitors": 23201,
+        "page_views": 1020,
+        "visits": 1020,
+        "unique_visitors": 176,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 987
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 1361
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 1530
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 995
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 1226
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1005
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1033
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1351
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 937
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 980
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 1941
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 3225
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 1580
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 1293
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 1451
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 1770
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 1927
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1336
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 1451
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 1972
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 1774
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 1637
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 3639
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2573
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2339
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1089
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 1470
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 1232
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 1383
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 1588
+            "date": "2026-12-01",
+            "pageViews": 1020
           }
         ]
       },
@@ -2171,14 +1607,18 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 48075
+          "pageViews": 48609
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 1020
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 84,
+        "page_views": 85,
         "rpm": 0.0
       },
       "yt_total_views": 75,
@@ -2335,129 +1775,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 50280,
-        "visits": 50280,
-        "unique_visitors": 23736,
+        "page_views": 644,
+        "visits": 644,
+        "unique_visitors": 346,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 867
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 638
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 1413
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 812
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 920
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1464
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 917
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 7294
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1343
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 2109
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 2230
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 1929
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 1638
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 902
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 981
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 1658
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 1617
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1135
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 968
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 1296
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 2187
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 1579
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 3657
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2588
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2211
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1463
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 1051
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 730
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 908
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 1775
+            "date": "2026-12-01",
+            "pageViews": 644
           }
         ]
       },
@@ -2518,14 +1842,18 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 50280
+          "pageViews": 50697
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 644
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 71,
+        "page_views": 76,
         "rpm": 0.0
       },
       "yt_total_views": 5,
@@ -2650,129 +1978,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 54054,
-        "visits": 54054,
-        "unique_visitors": 30463,
+        "page_views": 738,
+        "visits": 738,
+        "unique_visitors": 274,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 768
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 760
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 1782
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 2538
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 1765
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1037
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1273
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1325
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1398
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 1302
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 1792
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 2630
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 1302
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 1943
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 2162
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 1547
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 1923
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1512
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 1665
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 1793
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 2137
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 1415
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 5564
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2903
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 3472
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1112
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 1458
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 1190
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 1167
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 1419
+            "date": "2026-12-01",
+            "pageViews": 738
           }
         ]
       },
@@ -2833,7 +2045,11 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 54054
+          "pageViews": 54392
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 738
         }
       ],
       "adsense": {
@@ -2906,7 +2122,7 @@
           "standard_id": "OiB3Keqih2c",
           "standard_url": "https://www.youtube.com/watch?v=OiB3Keqih2c",
           "shorts_stats": {
-            "views": 100,
+            "views": 103,
             "likes": 0,
             "comments": 0,
             "title": "Why Your Dog's Cough Sounds Like Choking (But Isn't)"
@@ -2917,7 +2133,7 @@
             "comments": 0,
             "title": "Why Your Dog's Cough Sounds Like Choking (But Isn't)"
           },
-          "total_views": 157
+          "total_views": 160
         },
         {
           "shorts_id": "NCQJLVjEERc",
@@ -2987,129 +2203,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 62897,
-        "visits": 62897,
-        "unique_visitors": 44894,
+        "page_views": 367,
+        "visits": 367,
+        "unique_visitors": 342,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 986
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 898
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 1696
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 1076
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 1642
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1721
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1389
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 2126
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 2427
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 1586
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 2459
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 3175
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 2543
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 2091
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 1876
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 2102
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 2462
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 2493
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 3515
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 2446
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 2194
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 1780
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 4862
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2808
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2488
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1719
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 2016
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 1019
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 1252
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 2050
+            "date": "2026-12-01",
+            "pageViews": 367
           }
         ]
       },
@@ -3170,17 +2270,21 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 62897
+          "pageViews": 63247
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 367
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 329,
+        "page_views": 349,
         "rpm": 0.0
       },
-      "yt_total_views": 195,
+      "yt_total_views": 198,
       "video_count": 10
     },
     {
@@ -3324,129 +2428,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 53153,
-        "visits": 53153,
-        "unique_visitors": 26300,
+        "page_views": 1039,
+        "visits": 1039,
+        "unique_visitors": 157,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 2041
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 962
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 1645
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 1422
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 1542
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1797
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1722
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1436
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1811
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 1667
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 2322
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 3159
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 1301
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 1225
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 2695
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 1885
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 2315
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1137
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 1500
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 1905
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 1619
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 1389
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 4989
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2297
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2015
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1072
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 980
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 1244
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 886
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 1173
+            "date": "2026-12-01",
+            "pageViews": 1039
           }
         ]
       },
@@ -3507,14 +2495,18 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 53153
+          "pageViews": 53465
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 1039
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 256,
+        "page_views": 263,
         "rpm": 0.0
       },
       "yt_total_views": 12,
@@ -3749,129 +2741,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 47937,
-        "visits": 47937,
-        "unique_visitors": 26478,
+        "page_views": 376,
+        "visits": 376,
+        "unique_visitors": 1002,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 1133
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 799
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 799
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 2204
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 936
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1560
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1107
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1109
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1202
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 1249
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 1117
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 1166
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 1259
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 3684
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 1808
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 1545
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 1806
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1215
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 1453
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 1597
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 2266
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 2132
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 4663
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2945
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2428
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1234
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 1136
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 811
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 901
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 673
+            "date": "2026-12-01",
+            "pageViews": 376
           }
         ]
       },
@@ -3932,14 +2808,18 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 47937
+          "pageViews": 48207
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 376
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 288,
+        "page_views": 325,
         "rpm": 0.0
       },
       "yt_total_views": 13,
@@ -4033,12 +2913,12 @@
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
           "standard_stats": {
-            "views": 205,
+            "views": 208,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
-          "total_views": 352
+          "total_views": 355
         },
         {
           "shorts_id": "I10o8EFJnnw",
@@ -4064,129 +2944,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 42888,
-        "visits": 42888,
-        "unique_visitors": 17792,
+        "page_views": 590,
+        "visits": 590,
+        "unique_visitors": 238,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 764
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 640
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 661
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 668
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 1514
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 822
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 852
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1314
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1465
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 1141
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 832
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 624
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 857
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 3262
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 993
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 1290
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 1937
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1343
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 1622
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 1055
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 2268
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 1586
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 5022
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2542
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2327
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1665
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 1452
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 898
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 785
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 687
+            "date": "2026-12-01",
+            "pageViews": 590
           }
         ]
       },
@@ -4247,7 +3011,11 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 42888
+          "pageViews": 43268
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 590
         }
       ],
       "adsense": {
@@ -4257,7 +3025,7 @@
         "page_views": 30,
         "rpm": 0.0
       },
-      "yt_total_views": 513,
+      "yt_total_views": 516,
       "video_count": 6
     },
     {
@@ -4401,129 +3169,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 56947,
-        "visits": 56947,
-        "unique_visitors": 123827,
+        "page_views": 610,
+        "visits": 610,
+        "unique_visitors": 2861,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 1800
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 1083
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 2007
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 1874
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 1111
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1128
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1821
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1309
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1305
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 1350
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 1837
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 1164
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 1970
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 3621
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 2237
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 2310
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 1798
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1107
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 1262
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 1688
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 1788
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 2395
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 5616
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 2777
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2894
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1500
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 1589
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 1144
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 2412
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 1050
+            "date": "2026-12-01",
+            "pageViews": 610
           }
         ]
       },
@@ -4584,14 +3236,18 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 56947
+          "pageViews": 57421
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 610
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 202,
+        "page_views": 211,
         "rpm": 0.0
       },
       "yt_total_views": 72,
@@ -4629,129 +3285,13 @@
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 53443,
-        "visits": 53443,
-        "unique_visitors": 41621,
+        "page_views": 1086,
+        "visits": 1086,
+        "unique_visitors": 361,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 1026
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 1049
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 1033
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 1099
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 1498
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1269
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1327
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1402
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1088
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 1367
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 1381
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 1379
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 1766
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 1860
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 1257
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 1539
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 1455
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1248
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 1400
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 1995
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 3006
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 2119
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 4038
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 4058
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2593
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 2088
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 2747
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 1823
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 2201
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 1332
+            "date": "2026-12-01",
+            "pageViews": 1086
           }
         ]
       },
@@ -4782,7 +3322,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 272
+          "pageViews": 279
         }
       ],
       "cf_monthly_views": [
@@ -4812,14 +3352,18 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 53443
+          "pageViews": 53950
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 1086
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 479,
+        "page_views": 495,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -4944,129 +3488,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 64507,
-        "visits": 64507,
-        "unique_visitors": 91169,
+        "page_views": 492,
+        "visits": 492,
+        "unique_visitors": 442,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 1221
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 1608
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 1405
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 963
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 985
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1705
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1066
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1231
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1170
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 2087
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 1778
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 2236
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 2399
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 2086
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 5119
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 2348
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 2662
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 1943
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 2437
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 2893
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 3756
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 2773
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 5431
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 3193
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2760
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1625
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 1901
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 1270
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 1186
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 1270
+            "date": "2026-12-01",
+            "pageViews": 492
           }
         ]
       },
@@ -5127,14 +3555,18 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 64507
+          "pageViews": 64827
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 492
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 509,
+        "page_views": 522,
         "rpm": 0.0
       },
       "yt_total_views": 40,
@@ -5237,129 +3669,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 57595,
-        "visits": 57595,
-        "unique_visitors": 28545,
+        "page_views": 758,
+        "visits": 758,
+        "unique_visitors": 310,
         "daily": [
           {
-            "date": "2026-11-01",
-            "pageViews": 1353
-          },
-          {
-            "date": "2026-11-02",
-            "pageViews": 617
-          },
-          {
-            "date": "2026-11-03",
-            "pageViews": 1340
-          },
-          {
-            "date": "2026-11-04",
-            "pageViews": 992
-          },
-          {
-            "date": "2026-11-05",
-            "pageViews": 924
-          },
-          {
-            "date": "2026-11-06",
-            "pageViews": 1028
-          },
-          {
-            "date": "2026-11-07",
-            "pageViews": 1400
-          },
-          {
-            "date": "2026-11-08",
-            "pageViews": 1582
-          },
-          {
-            "date": "2026-11-09",
-            "pageViews": 1471
-          },
-          {
-            "date": "2026-11-10",
-            "pageViews": 632
-          },
-          {
-            "date": "2026-11-11",
-            "pageViews": 1010
-          },
-          {
-            "date": "2026-11-12",
-            "pageViews": 1068
-          },
-          {
-            "date": "2026-11-13",
-            "pageViews": 845
-          },
-          {
-            "date": "2026-11-14",
-            "pageViews": 958
-          },
-          {
-            "date": "2026-11-15",
-            "pageViews": 1702
-          },
-          {
-            "date": "2026-11-16",
-            "pageViews": 2014
-          },
-          {
-            "date": "2026-11-17",
-            "pageViews": 3260
-          },
-          {
-            "date": "2026-11-18",
-            "pageViews": 4012
-          },
-          {
-            "date": "2026-11-19",
-            "pageViews": 4063
-          },
-          {
-            "date": "2026-11-20",
-            "pageViews": 4363
-          },
-          {
-            "date": "2026-11-21",
-            "pageViews": 3035
-          },
-          {
-            "date": "2026-11-22",
-            "pageViews": 1795
-          },
-          {
-            "date": "2026-11-23",
-            "pageViews": 4541
-          },
-          {
-            "date": "2026-11-24",
-            "pageViews": 3006
-          },
-          {
-            "date": "2026-11-25",
-            "pageViews": 2602
-          },
-          {
-            "date": "2026-11-26",
-            "pageViews": 1284
-          },
-          {
-            "date": "2026-11-27",
-            "pageViews": 1761
-          },
-          {
-            "date": "2026-11-28",
-            "pageViews": 2108
-          },
-          {
-            "date": "2026-11-29",
-            "pageViews": 1162
-          },
-          {
-            "date": "2026-11-30",
-            "pageViews": 1667
+            "date": "2026-12-01",
+            "pageViews": 758
           }
         ]
       },
@@ -5420,7 +3736,11 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 57595
+          "pageViews": 57936
+        },
+        {
+          "month": "2026-12",
+          "pageViews": 758
         }
       ],
       "adsense": {
