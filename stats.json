@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-01T08:02:02.061169+00:00",
+  "generated_at": "2026-12-02T09:39:43.116212+00:00",
   "period": {
     "start": "2026-12-01",
-    "end": "2026-12-01"
+    "end": "2026-12-02"
   },
   "totals": {
-    "revenue": 4.13,
-    "page_views": 11092,
-    "page_views_alltime": 2624664,
-    "visits": 11092,
-    "articles": 2308,
+    "revenue": 4.42,
+    "page_views": 35670,
+    "page_views_alltime": 2649242,
+    "visits": 35670,
+    "articles": 2311,
     "videos": 172,
     "channels": 14,
-    "yt_views": 2058,
+    "yt_views": 2074,
     "sites": 15
   },
   "adsense_connected": true,
@@ -36,7 +36,7 @@
       "color": "#f59e0b",
       "niche": "Medicare & senior health",
       "rpm_est": "12-18",
-      "articles": 169,
+      "articles": 168,
       "article_titles": [
         "Aco Copay Waivers Original Medicare May Soon Cost Less At The Doctor",
         "Ai Prior Auth In Original Medicare What Wiser Has Done So Far",
@@ -54,10 +54,10 @@
         "Cms Proposes Making Medicare Drug Price Negotiations Permanent",
         "Cms Proposes Medicare Pay Cuts For 2027 What Patients Should Know",
         "Comparing Medicare Part D Plans",
-        "Difference Between Medicare And Medicaid Explained",
         "Do I Need Medicare If Im Still Working",
         "Does Medicare Cover 100 Percent",
-        "Does Medicare Cover Assisted Living"
+        "Does Medicare Cover Assisted Living",
+        "Does Medicare Cover Cataract Surgery"
       ],
       "videos": [
         {
@@ -290,13 +290,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 1186,
-        "visits": 1186,
-        "unique_visitors": 330,
+        "page_views": 3800,
+        "visits": 3800,
+        "unique_visitors": 2103,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 1186
+            "pageViews": 3373
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 427
           }
         ]
       },
@@ -327,7 +331,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 17
+          "pageViews": 20
         }
       ],
       "cf_monthly_views": [
@@ -361,15 +365,15 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 1186
+          "pageViews": 3800
         }
       ],
       "adsense": {
-        "revenue": 4.14,
-        "impressions": 1030,
-        "clicks": 13,
-        "page_views": 271,
-        "rpm": 15.28
+        "revenue": 4.42,
+        "impressions": 1119,
+        "clicks": 14,
+        "page_views": 330,
+        "rpm": 13.39
       },
       "yt_total_views": 23,
       "video_count": 19
@@ -610,7 +614,7 @@
           "standard_id": "FQTr6YXrdV8",
           "standard_url": "https://www.youtube.com/watch?v=FQTr6YXrdV8",
           "shorts_stats": {
-            "views": 29,
+            "views": 30,
             "likes": 0,
             "comments": 0,
             "title": "Zero Down Solar Is Real \u2014 Here's What They Won't Tell You"
@@ -621,7 +625,7 @@
             "comments": 0,
             "title": "Zero Down Solar Is Real \u2014 Here's What They Won't Tell You"
           },
-          "total_views": 35
+          "total_views": 36
         },
         {
           "shorts_id": "wgAuE-vK_hQ",
@@ -693,10 +697,14 @@
       "cloudflare": {
         "page_views": 0,
         "visits": 0,
-        "unique_visitors": 189,
+        "unique_visitors": 694,
         "daily": [
           {
             "date": "2026-12-01",
+            "pageViews": 0
+          },
+          {
+            "date": "2026-12-02",
             "pageViews": 0
           }
         ]
@@ -772,7 +780,7 @@
         "page_views": 137,
         "rpm": 0.0
       },
-      "yt_total_views": 563,
+      "yt_total_views": 564,
       "video_count": 26
     },
     {
@@ -982,13 +990,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 1286,
-        "visits": 1286,
-        "unique_visitors": 478,
+        "page_views": 4588,
+        "visits": 4588,
+        "unique_visitors": 1870,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 1286
+            "pageViews": 3556
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 1032
           }
         ]
       },
@@ -1019,7 +1031,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 0
+          "pageViews": 1
         }
       ],
       "cf_monthly_views": [
@@ -1053,14 +1065,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 1286
+          "pageViews": 4588
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 46,
+        "page_views": 117,
         "rpm": 0.0
       },
       "yt_total_views": 375,
@@ -1217,13 +1229,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 900,
-        "visits": 900,
-        "unique_visitors": 122,
+        "page_views": 2862,
+        "visits": 2862,
+        "unique_visitors": 741,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 900
+            "pageViews": 2171
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 691
           }
         ]
       },
@@ -1288,14 +1304,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 900
+          "pageViews": 2862
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 30,
+        "page_views": 105,
         "rpm": 0.0
       },
       "yt_total_views": 33,
@@ -1308,7 +1324,7 @@
       "color": "#3b82f6",
       "niche": "Home insurance",
       "rpm_est": "12-20",
-      "articles": 154,
+      "articles": 156,
       "article_titles": [
         "Actual Cash Value Vs Replacement Cost Explained",
         "Additional Living Expenses Coverage",
@@ -1540,13 +1556,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 1020,
-        "visits": 1020,
-        "unique_visitors": 176,
+        "page_views": 3404,
+        "visits": 3404,
+        "unique_visitors": 1004,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 1020
+            "pageViews": 3029
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 375
           }
         ]
       },
@@ -1611,14 +1631,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 1020
+          "pageViews": 3404
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 85,
+        "page_views": 172,
         "rpm": 0.0
       },
       "yt_total_views": 75,
@@ -1631,7 +1651,7 @@
       "color": "#8b5cf6",
       "niche": "Mortgage & home finance",
       "rpm_est": "10-18",
-      "articles": 151,
+      "articles": 152,
       "article_titles": [
         "15 Year Vs 30 Year Mortgage Pros And Cons",
         "A December Fed Hike Looks Likely What Buyers Should Do Now",
@@ -1646,13 +1666,13 @@
         "Can I Get A Mortgage On 1099 Income",
         "Can I Get A Mortgage While Self Employed",
         "Can I Refinance A Heloc",
+        "Can I Refinance An Arm Mortgage",
         "Cash Out Refinance Explained",
         "Cash Out Refinance Vs Home Equity Loan Comparison",
         "Closing Cost Estimator",
         "Condo Mortgage Requirements",
         "Conforming Loan Limits",
-        "Construction Loan Explained",
-        "Conventional Loan Requirements"
+        "Construction Loan Explained"
       ],
       "videos": [
         {
@@ -1775,13 +1795,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 644,
-        "visits": 644,
-        "unique_visitors": 346,
+        "page_views": 1708,
+        "visits": 1708,
+        "unique_visitors": 1021,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 644
+            "pageViews": 1538
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 170
           }
         ]
       },
@@ -1846,14 +1870,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 644
+          "pageViews": 1708
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 76,
+        "page_views": 163,
         "rpm": 0.0
       },
       "yt_total_views": 5,
@@ -1978,13 +2002,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 738,
-        "visits": 738,
-        "unique_visitors": 274,
+        "page_views": 1844,
+        "visits": 1844,
+        "unique_visitors": 912,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 738
+            "pageViews": 1729
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 115
           }
         ]
       },
@@ -2049,14 +2077,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 738
+          "pageViews": 1844
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 41,
+        "page_views": 113,
         "rpm": 0.0
       },
       "yt_total_views": 15,
@@ -2122,7 +2150,7 @@
           "standard_id": "OiB3Keqih2c",
           "standard_url": "https://www.youtube.com/watch?v=OiB3Keqih2c",
           "shorts_stats": {
-            "views": 103,
+            "views": 104,
             "likes": 0,
             "comments": 0,
             "title": "Why Your Dog's Cough Sounds Like Choking (But Isn't)"
@@ -2133,7 +2161,7 @@
             "comments": 0,
             "title": "Why Your Dog's Cough Sounds Like Choking (But Isn't)"
           },
-          "total_views": 160
+          "total_views": 161
         },
         {
           "shorts_id": "NCQJLVjEERc",
@@ -2203,13 +2231,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 367,
-        "visits": 367,
-        "unique_visitors": 342,
+        "page_views": 1322,
+        "visits": 1322,
+        "unique_visitors": 1455,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 367
+            "pageViews": 1065
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 257
           }
         ]
       },
@@ -2274,17 +2306,17 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 367
+          "pageViews": 1322
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 349,
+        "page_views": 487,
         "rpm": 0.0
       },
-      "yt_total_views": 198,
+      "yt_total_views": 199,
       "video_count": 10
     },
     {
@@ -2428,13 +2460,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 1039,
-        "visits": 1039,
-        "unique_visitors": 157,
+        "page_views": 1968,
+        "visits": 1968,
+        "unique_visitors": 757,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 1039
+            "pageViews": 1861
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 107
           }
         ]
       },
@@ -2465,7 +2501,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 0
+          "pageViews": 1
         }
       ],
       "cf_monthly_views": [
@@ -2499,14 +2535,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 1039
+          "pageViews": 1968
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 263,
+        "page_views": 346,
         "rpm": 0.0
       },
       "yt_total_views": 12,
@@ -2741,13 +2777,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 376,
-        "visits": 376,
-        "unique_visitors": 1002,
+        "page_views": 1721,
+        "visits": 1721,
+        "unique_visitors": 1900,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 376
+            "pageViews": 1456
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 265
           }
         ]
       },
@@ -2812,14 +2852,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 376
+          "pageViews": 1721
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 325,
+        "page_views": 427,
         "rpm": 0.0
       },
       "yt_total_views": 13,
@@ -2832,7 +2872,7 @@
       "color": "#a16207",
       "niche": "Backyard chickens & poultry",
       "rpm_est": "3-6",
-      "articles": 166,
+      "articles": 167,
       "article_titles": [
         "Adding Light For Winter Egg Production",
         "Aggressive Chickens",
@@ -2907,18 +2947,18 @@
           "standard_id": "0ZXQavMDTuk",
           "standard_url": "https://www.youtube.com/watch?v=0ZXQavMDTuk",
           "shorts_stats": {
-            "views": 147,
+            "views": 153,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
           "standard_stats": {
-            "views": 208,
+            "views": 216,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
-          "total_views": 355
+          "total_views": 369
         },
         {
           "shorts_id": "I10o8EFJnnw",
@@ -2944,13 +2984,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 590,
-        "visits": 590,
-        "unique_visitors": 238,
+        "page_views": 1938,
+        "visits": 1938,
+        "unique_visitors": 722,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 590
+            "pageViews": 1745
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 193
           }
         ]
       },
@@ -3015,17 +3059,17 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 590
+          "pageViews": 1938
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 30,
+        "page_views": 112,
         "rpm": 0.0
       },
-      "yt_total_views": 516,
+      "yt_total_views": 530,
       "video_count": 6
     },
     {
@@ -3169,13 +3213,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 610,
-        "visits": 610,
-        "unique_visitors": 2861,
+        "page_views": 2471,
+        "visits": 2471,
+        "unique_visitors": 4804,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 610
+            "pageViews": 2170
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 301
           }
         ]
       },
@@ -3240,14 +3288,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 610
+          "pageViews": 2471
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 211,
+        "page_views": 304,
         "rpm": 0.0
       },
       "yt_total_views": 72,
@@ -3285,13 +3333,17 @@
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 1086,
-        "visits": 1086,
-        "unique_visitors": 361,
+        "page_views": 3691,
+        "visits": 3691,
+        "unique_visitors": 1561,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 1086
+            "pageViews": 3186
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 505
           }
         ]
       },
@@ -3322,7 +3374,7 @@
         },
         {
           "month": "2026-11",
-          "pageViews": 279
+          "pageViews": 286
         }
       ],
       "cf_monthly_views": [
@@ -3356,14 +3408,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 1086
+          "pageViews": 3691
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 495,
+        "page_views": 656,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -3488,13 +3540,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 492,
-        "visits": 492,
-        "unique_visitors": 442,
+        "page_views": 1980,
+        "visits": 1980,
+        "unique_visitors": 1488,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 492
+            "pageViews": 1667
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 313
           }
         ]
       },
@@ -3559,14 +3615,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 492
+          "pageViews": 1980
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 522,
+        "page_views": 621,
         "rpm": 0.0
       },
       "yt_total_views": 40,
@@ -3669,13 +3725,17 @@
         }
       ],
       "cloudflare": {
-        "page_views": 758,
-        "visits": 758,
-        "unique_visitors": 310,
+        "page_views": 2373,
+        "visits": 2373,
+        "unique_visitors": 1397,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 758
+            "pageViews": 2209
+          },
+          {
+            "date": "2026-12-02",
+            "pageViews": 164
           }
         ]
       },
@@ -3740,14 +3800,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 758
+          "pageViews": 2373
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 167,
+        "page_views": 236,
         "rpm": 0.0
       },
       "yt_total_views": 118,
