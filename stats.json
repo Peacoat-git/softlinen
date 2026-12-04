@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-03T14:02:21.385683+00:00",
+  "generated_at": "2026-12-04T09:21:36.548374+00:00",
   "period": {
     "start": "2026-12-01",
-    "end": "2026-12-03"
+    "end": "2026-12-04"
   },
   "totals": {
-    "revenue": 4.96,
-    "page_views": 50598,
-    "page_views_alltime": 2664170,
-    "visits": 50598,
-    "articles": 2315,
+    "revenue": 5.19,
+    "page_views": 61863,
+    "page_views_alltime": 2675435,
+    "visits": 61863,
+    "articles": 2323,
     "videos": 172,
     "channels": 14,
-    "yt_views": 2081,
+    "yt_views": 2085,
     "sites": 15
   },
   "adsense_connected": true,
@@ -36,7 +36,7 @@
       "color": "#f59e0b",
       "niche": "Medicare & senior health",
       "rpm_est": "12-18",
-      "articles": 169,
+      "articles": 170,
       "article_titles": [
         "Aco Copay Waivers Original Medicare May Soon Cost Less At The Doctor",
         "Ai Prior Auth In Original Medicare What Wiser Has Done So Far",
@@ -290,9 +290,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 5478,
-        "visits": 5478,
-        "unique_visitors": 3649,
+        "page_views": 6673,
+        "visits": 6673,
+        "unique_visitors": 4597,
         "daily": [
           {
             "date": "2026-12-01",
@@ -304,7 +304,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 606
+            "pageViews": 1480
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 321
           }
         ]
       },
@@ -339,7 +343,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 0
+          "pageViews": 2
         }
       ],
       "cf_monthly_views": [
@@ -373,15 +377,15 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 5478
+          "pageViews": 6673
         }
       ],
       "adsense": {
-        "revenue": 4.96,
-        "impressions": 1259,
-        "clicks": 17,
-        "page_views": 358,
-        "rpm": 13.85
+        "revenue": 5.2,
+        "impressions": 1329,
+        "clicks": 21,
+        "page_views": 372,
+        "rpm": 13.98
       },
       "yt_total_views": 23,
       "video_count": 19
@@ -705,7 +709,7 @@
       "cloudflare": {
         "page_views": 0,
         "visits": 0,
-        "unique_visitors": 1209,
+        "unique_visitors": 1516,
         "daily": [
           {
             "date": "2026-12-01",
@@ -717,6 +721,10 @@
           },
           {
             "date": "2026-12-03",
+            "pageViews": 0
+          },
+          {
+            "date": "2026-12-04",
             "pageViews": 0
           }
         ]
@@ -806,7 +814,7 @@
       "color": "#10b981",
       "niche": "Solar energy",
       "rpm_est": "8-14",
-      "articles": 179,
+      "articles": 180,
       "article_titles": [
         "Apsystems Ez1 Lv Plug In Balcony Solar Arrives In The Us",
         "Balcony Solar Laws Are Going Live What Your State Allows Now",
@@ -1006,9 +1014,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 7064,
-        "visits": 7064,
-        "unique_visitors": 3909,
+        "page_views": 8917,
+        "visits": 8917,
+        "unique_visitors": 5060,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1020,7 +1028,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 843
+            "pageViews": 1651
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 1045
           }
         ]
       },
@@ -1089,14 +1101,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 7064
+          "pageViews": 8917
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 155,
+        "page_views": 176,
         "rpm": 0.0
       },
       "yt_total_views": 375,
@@ -1216,7 +1228,7 @@
           "standard_id": "9wb5OVP2KiU",
           "standard_url": "https://www.youtube.com/watch?v=9wb5OVP2KiU",
           "shorts_stats": {
-            "views": 4,
+            "views": 5,
             "likes": 0,
             "comments": 0,
             "title": "Insurance AI Is Auto-Denying Whiplash Claims in 2026 (Former Adjuster Explains)"
@@ -1227,7 +1239,7 @@
             "comments": 0,
             "title": "Insurance AI Is Auto-Denying Whiplash Claims in 2026 (Former Adjuster Explains)"
           },
-          "total_views": 6
+          "total_views": 7
         },
         {
           "shorts_id": "7okFwCII21A",
@@ -1253,9 +1265,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 3514,
-        "visits": 3514,
-        "unique_visitors": 1295,
+        "page_views": 4041,
+        "visits": 4041,
+        "unique_visitors": 1642,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1267,7 +1279,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 132
+            "pageViews": 569
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 90
           }
         ]
       },
@@ -1336,17 +1352,17 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 3514
+          "pageViews": 4041
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 106,
+        "page_views": 110,
         "rpm": 0.0
       },
-      "yt_total_views": 33,
+      "yt_total_views": 34,
       "video_count": 11
     },
     {
@@ -1588,9 +1604,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 4537,
-        "visits": 4537,
-        "unique_visitors": 1815,
+        "page_views": 5546,
+        "visits": 5546,
+        "unique_visitors": 2405,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1602,7 +1618,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 340
+            "pageViews": 980
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 369
           }
         ]
       },
@@ -1671,14 +1691,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 4537
+          "pageViews": 5546
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 175,
+        "page_views": 178,
         "rpm": 0.0
       },
       "yt_total_views": 75,
@@ -1691,7 +1711,7 @@
       "color": "#8b5cf6",
       "niche": "Mortgage & home finance",
       "rpm_est": "10-18",
-      "articles": 152,
+      "articles": 153,
       "article_titles": [
         "15 Year Vs 30 Year Mortgage Pros And Cons",
         "A December Fed Hike Looks Likely What Buyers Should Do Now",
@@ -1707,12 +1727,12 @@
         "Can I Get A Mortgage While Self Employed",
         "Can I Refinance A Heloc",
         "Can I Refinance An Arm Mortgage",
+        "Can I Refinance An Fha Loan",
         "Cash Out Refinance Explained",
         "Cash Out Refinance Vs Home Equity Loan Comparison",
         "Closing Cost Estimator",
         "Condo Mortgage Requirements",
-        "Conforming Loan Limits",
-        "Construction Loan Explained"
+        "Conforming Loan Limits"
       ],
       "videos": [
         {
@@ -1835,9 +1855,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 2548,
-        "visits": 2548,
-        "unique_visitors": 2014,
+        "page_views": 3018,
+        "visits": 3018,
+        "unique_visitors": 2456,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1849,7 +1869,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 365
+            "pageViews": 746
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 89
           }
         ]
       },
@@ -1918,14 +1942,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 2548
+          "pageViews": 3018
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 164,
+        "page_views": 165,
         "rpm": 0.0
       },
       "yt_total_views": 5,
@@ -1938,7 +1962,7 @@
       "color": "#ec4899",
       "niche": "Mental health & therapy",
       "rpm_est": "8-14",
-      "articles": 164,
+      "articles": 165,
       "article_titles": [
         "988 Suicide And Crisis Lifeline How It Works",
         "A Single Dose Lsd Drug Just Beat Every Approved Depression Treatment",
@@ -2050,9 +2074,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 2691,
-        "visits": 2691,
-        "unique_visitors": 1881,
+        "page_views": 3183,
+        "visits": 3183,
+        "unique_visitors": 2330,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2064,7 +2088,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 235
+            "pageViews": 598
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 129
           }
         ]
       },
@@ -2099,7 +2127,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 0
+          "pageViews": 1
         }
       ],
       "cf_monthly_views": [
@@ -2133,14 +2161,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 2691
+          "pageViews": 3183
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 169,
+        "page_views": 172,
         "rpm": 0.0
       },
       "yt_total_views": 15,
@@ -2153,7 +2181,7 @@
       "color": "#f97316",
       "niche": "Pet health & vet care",
       "rpm_est": "6-12",
-      "articles": 165,
+      "articles": 166,
       "article_titles": [
         "A Cheaper Generic For Dogs With Heart Disease Is Now Available",
         "Adequan Canine Recalled Glass Fibers Found In Injection Vials",
@@ -2287,9 +2315,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 1960,
-        "visits": 1960,
-        "unique_visitors": 2714,
+        "page_views": 2494,
+        "visits": 2494,
+        "unique_visitors": 8878,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2301,7 +2329,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 263
+            "pageViews": 616
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 181
           }
         ]
       },
@@ -2370,14 +2402,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 1960
+          "pageViews": 2494
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 565,
+        "page_views": 616,
         "rpm": 0.0
       },
       "yt_total_views": 202,
@@ -2524,9 +2556,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 2850,
-        "visits": 2850,
-        "unique_visitors": 1702,
+        "page_views": 3291,
+        "visits": 3291,
+        "unique_visitors": 2138,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2538,7 +2570,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 254
+            "pageViews": 579
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 116
           }
         ]
       },
@@ -2607,14 +2643,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 2850
+          "pageViews": 3291
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 366,
+        "page_views": 372,
         "rpm": 0.0
       },
       "yt_total_views": 12,
@@ -2627,9 +2663,10 @@
       "color": "#84cc16",
       "niche": "Keto & low-carb diet",
       "rpm_est": "4-8",
-      "articles": 163,
+      "articles": 164,
       "article_titles": [
         "Are Carrots Keto Friendly",
+        "Artificial Sweeteners Side Effects",
         "Best Electrolyte Supplements For Keto Beginners",
         "Best Fats On Keto",
         "Best Keto Bread Brands",
@@ -2647,8 +2684,7 @@
         "Constipation On Keto Remedies",
         "Cruciferous Vegetables Keto",
         "Dirty Keto Vs Clean Keto",
-        "Easy Keto Meals",
-        "Electrolytes On Keto"
+        "Easy Keto Meals"
       ],
       "videos": [
         {
@@ -2849,9 +2885,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 2287,
-        "visits": 2287,
-        "unique_visitors": 2854,
+        "page_views": 3040,
+        "visits": 3040,
+        "unique_visitors": 3425,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2863,7 +2899,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 205
+            "pageViews": 832
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 126
           }
         ]
       },
@@ -2932,14 +2972,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 2287
+          "pageViews": 3040
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 450,
+        "page_views": 463,
         "rpm": 0.0
       },
       "yt_total_views": 13,
@@ -3033,12 +3073,12 @@
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
           "standard_stats": {
-            "views": 219,
+            "views": 222,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
-          "total_views": 373
+          "total_views": 376
         },
         {
           "shorts_id": "I10o8EFJnnw",
@@ -3064,9 +3104,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 2425,
-        "visits": 2425,
-        "unique_visitors": 1239,
+        "page_views": 2846,
+        "visits": 2846,
+        "unique_visitors": 1636,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3078,7 +3118,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 128
+            "pageViews": 425
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 124
           }
         ]
       },
@@ -3147,17 +3191,17 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 2425
+          "pageViews": 2846
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 112,
+        "page_views": 114,
         "rpm": 0.0
       },
-      "yt_total_views": 534,
+      "yt_total_views": 537,
       "video_count": 6
     },
     {
@@ -3301,9 +3345,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 3558,
-        "visits": 3558,
-        "unique_visitors": 8088,
+        "page_views": 4962,
+        "visits": 4962,
+        "unique_visitors": 11199,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3315,7 +3359,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 503
+            "pageViews": 925
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 982
           }
         ]
       },
@@ -3384,14 +3432,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 3558
+          "pageViews": 4962
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 311,
+        "page_views": 325,
         "rpm": 0.0
       },
       "yt_total_views": 72,
@@ -3429,9 +3477,9 @@
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 5458,
-        "visits": 5458,
-        "unique_visitors": 3116,
+        "page_views": 6580,
+        "visits": 6580,
+        "unique_visitors": 3990,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3443,7 +3491,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 700
+            "pageViews": 1403
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 419
           }
         ]
       },
@@ -3478,7 +3530,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 14
+          "pageViews": 22
         }
       ],
       "cf_monthly_views": [
@@ -3512,14 +3564,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 5458
+          "pageViews": 6580
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 720,
+        "page_views": 790,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -3532,7 +3584,7 @@
       "color": "#059669",
       "niche": "Senior fitness & health",
       "rpm_est": "5-10",
-      "articles": 148,
+      "articles": 149,
       "article_titles": [
         "10 Minute Exercise Routine For Seniors",
         "A 4 Minute Daily Workout Just Proved It Can Transform Fitness After 65",
@@ -3644,9 +3696,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 3090,
-        "visits": 3090,
-        "unique_visitors": 2655,
+        "page_views": 3632,
+        "visits": 3632,
+        "unique_visitors": 3258,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3658,7 +3710,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 303
+            "pageViews": 653
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 192
           }
         ]
       },
@@ -3727,14 +3783,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 3090
+          "pageViews": 3632
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 661,
+        "page_views": 685,
         "rpm": 0.0
       },
       "yt_total_views": 40,
@@ -3747,7 +3803,7 @@
       "color": "#dc2626",
       "niche": "DIY home repair",
       "rpm_est": "4-8",
-      "articles": 152,
+      "articles": 153,
       "article_titles": [
         "Ai Repair Apps Are Changing How Homeowners Diagnose Problems",
         "Beat The August Lumber Price Hike Before It Hits Your Project",
@@ -3837,9 +3893,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 3138,
-        "visits": 3138,
-        "unique_visitors": 2195,
+        "page_views": 3640,
+        "visits": 3640,
+        "unique_visitors": 2715,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3851,7 +3907,11 @@
           },
           {
             "date": "2026-12-03",
-            "pageViews": 280
+            "pageViews": 599
+          },
+          {
+            "date": "2026-12-04",
+            "pageViews": 183
           }
         ]
       },
@@ -3920,14 +3980,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 3138
+          "pageViews": 3640
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 241,
+        "page_views": 243,
         "rpm": 0.0
       },
       "yt_total_views": 118,
