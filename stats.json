@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-05T14:50:55.326009+00:00",
+  "generated_at": "2026-12-05T23:34:35.864493+00:00",
   "period": {
     "start": "2026-12-01",
     "end": "2026-12-05"
   },
   "totals": {
-    "revenue": 5.75,
-    "page_views": 80355,
-    "page_views_alltime": 2693927,
-    "visits": 80355,
-    "articles": 2334,
+    "revenue": 5.92,
+    "page_views": 86499,
+    "page_views_alltime": 2700069,
+    "visits": 86499,
+    "articles": 2340,
     "videos": 172,
     "channels": 14,
-    "yt_views": 2093,
+    "yt_views": 2094,
     "sites": 15
   },
   "adsense_connected": true,
@@ -36,7 +36,7 @@
       "color": "#f59e0b",
       "niche": "Medicare & senior health",
       "rpm_est": "12-18",
-      "articles": 171,
+      "articles": 172,
       "article_titles": [
         "Aco Copay Waivers Original Medicare May Soon Cost Less At The Doctor",
         "Ai Prior Auth In Original Medicare What Wiser Has Done So Far",
@@ -290,9 +290,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 8850,
-        "visits": 8850,
-        "unique_visitors": 6003,
+        "page_views": 9519,
+        "visits": 9519,
+        "unique_visitors": 6419,
         "daily": [
           {
             "date": "2026-12-01",
@@ -312,7 +312,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 1246
+            "pageViews": 1915
           }
         ]
       },
@@ -381,15 +381,15 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 8850
+          "pageViews": 9519
         }
       ],
       "adsense": {
-        "revenue": 5.75,
-        "impressions": 1453,
-        "clicks": 24,
-        "page_views": 404,
-        "rpm": 14.23
+        "revenue": 5.93,
+        "impressions": 1498,
+        "clicks": 26,
+        "page_views": 415,
+        "rpm": 14.29
       },
       "yt_total_views": 23,
       "video_count": 19
@@ -713,7 +713,7 @@
       "cloudflare": {
         "page_views": 0,
         "visits": 0,
-        "unique_visitors": 2023,
+        "unique_visitors": 2122,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1022,9 +1022,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 10987,
-        "visits": 10987,
-        "unique_visitors": 6957,
+        "page_views": 11947,
+        "visits": 11947,
+        "unique_visitors": 7825,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1044,7 +1044,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 969
+            "pageViews": 1929
           }
         ]
       },
@@ -1113,14 +1113,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 10987
+          "pageViews": 11947
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 189,
+        "page_views": 191,
         "rpm": 0.0
       },
       "yt_total_views": 375,
@@ -1133,7 +1133,7 @@
       "color": "#ef4444",
       "niche": "Personal injury law",
       "rpm_est": "15-25",
-      "articles": 151,
+      "articles": 152,
       "article_titles": [
         "Accident Scene Photos What To Take",
         "Accident With An Uninsured Driver What To Do",
@@ -1277,9 +1277,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 5051,
-        "visits": 5051,
-        "unique_visitors": 2332,
+        "page_views": 5347,
+        "visits": 5347,
+        "unique_visitors": 2521,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1299,7 +1299,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 398
+            "pageViews": 694
           }
         ]
       },
@@ -1368,7 +1368,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 5051
+          "pageViews": 5347
         }
       ],
       "adsense": {
@@ -1388,7 +1388,7 @@
       "color": "#3b82f6",
       "niche": "Home insurance",
       "rpm_est": "12-20",
-      "articles": 158,
+      "articles": 159,
       "article_titles": [
         "Actual Cash Value Vs Replacement Cost Explained",
         "Additional Living Expenses Coverage",
@@ -1620,9 +1620,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 7380,
-        "visits": 7380,
-        "unique_visitors": 3580,
+        "page_views": 7948,
+        "visits": 7948,
+        "unique_visitors": 3870,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1642,7 +1642,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 836
+            "pageViews": 1404
           }
         ]
       },
@@ -1711,7 +1711,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 7380
+          "pageViews": 7948
         }
       ],
       "adsense": {
@@ -1731,7 +1731,7 @@
       "color": "#8b5cf6",
       "niche": "Mortgage & home finance",
       "rpm_est": "10-18",
-      "articles": 153,
+      "articles": 154,
       "article_titles": [
         "15 Year Vs 30 Year Mortgage Pros And Cons",
         "A December Fed Hike Looks Likely What Buyers Should Do Now",
@@ -1875,9 +1875,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 3585,
-        "visits": 3585,
-        "unique_visitors": 3097,
+        "page_views": 3940,
+        "visits": 3940,
+        "unique_visitors": 3294,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1897,7 +1897,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 298
+            "pageViews": 653
           }
         ]
       },
@@ -1966,7 +1966,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 3585
+          "pageViews": 3940
         }
       ],
       "adsense": {
@@ -1986,7 +1986,7 @@
       "color": "#ec4899",
       "niche": "Mental health & therapy",
       "rpm_est": "8-14",
-      "articles": 166,
+      "articles": 167,
       "article_titles": [
         "988 Suicide And Crisis Lifeline How It Works",
         "A Single Dose Lsd Drug Just Beat Every Approved Depression Treatment",
@@ -2098,9 +2098,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 4573,
-        "visits": 4573,
-        "unique_visitors": 3340,
+        "page_views": 4901,
+        "visits": 4901,
+        "unique_visitors": 3621,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2120,7 +2120,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 495
+            "pageViews": 823
           }
         ]
       },
@@ -2189,14 +2189,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 4573
+          "pageViews": 4901
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 173,
+        "page_views": 174,
         "rpm": 0.0
       },
       "yt_total_views": 15,
@@ -2343,9 +2343,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 3269,
-        "visits": 3269,
-        "unique_visitors": 10885,
+        "page_views": 3476,
+        "visits": 3476,
+        "unique_visitors": 11579,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2365,7 +2365,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 349
+            "pageViews": 556
           }
         ]
       },
@@ -2434,14 +2434,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 3269
+          "pageViews": 3476
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 677,
+        "page_views": 690,
         "rpm": 0.0
       },
       "yt_total_views": 202,
@@ -2588,9 +2588,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 3935,
-        "visits": 3935,
-        "unique_visitors": 2932,
+        "page_views": 4207,
+        "visits": 4207,
+        "unique_visitors": 3178,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2610,7 +2610,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 298
+            "pageViews": 570
           }
         ]
       },
@@ -2679,14 +2679,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 3935
+          "pageViews": 4207
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 387,
+        "page_views": 390,
         "rpm": 0.0
       },
       "yt_total_views": 12,
@@ -2921,9 +2921,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 3787,
-        "visits": 3787,
-        "unique_visitors": 4853,
+        "page_views": 4009,
+        "visits": 4009,
+        "unique_visitors": 5082,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2943,7 +2943,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 477
+            "pageViews": 699
           }
         ]
       },
@@ -3012,14 +3012,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 3787
+          "pageViews": 4009
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 515,
+        "page_views": 526,
         "rpm": 0.0
       },
       "yt_total_views": 13,
@@ -3113,12 +3113,12 @@
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
           "standard_stats": {
-            "views": 227,
+            "views": 228,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
-          "total_views": 383
+          "total_views": 384
         },
         {
           "shorts_id": "I10o8EFJnnw",
@@ -3144,9 +3144,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 3690,
-        "visits": 3690,
-        "unique_visitors": 2552,
+        "page_views": 4022,
+        "visits": 4022,
+        "unique_visitors": 2846,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3166,7 +3166,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 429
+            "pageViews": 761
           }
         ]
       },
@@ -3235,7 +3235,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 3690
+          "pageViews": 4022
         }
       ],
       "adsense": {
@@ -3245,7 +3245,7 @@
         "page_views": 114,
         "rpm": 0.0
       },
-      "yt_total_views": 544,
+      "yt_total_views": 545,
       "video_count": 6
     },
     {
@@ -3389,9 +3389,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 6156,
-        "visits": 6156,
-        "unique_visitors": 17625,
+        "page_views": 6631,
+        "visits": 6631,
+        "unique_visitors": 20163,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3411,7 +3411,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 652
+            "pageViews": 1127
           }
         ]
       },
@@ -3480,14 +3480,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 6156
+          "pageViews": 6631
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 344,
+        "page_views": 350,
         "rpm": 0.0
       },
       "yt_total_views": 72,
@@ -3525,9 +3525,9 @@
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 10016,
-        "visits": 10016,
-        "unique_visitors": 6735,
+        "page_views": 10975,
+        "visits": 10975,
+        "unique_visitors": 7574,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3547,7 +3547,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 2256
+            "pageViews": 3215
           }
         ]
       },
@@ -3616,14 +3616,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 10016
+          "pageViews": 10975
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 872,
+        "page_views": 883,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -3748,13 +3748,13 @@
         }
       ],
       "cloudflare": {
-        "page_views": 4593,
-        "visits": 4593,
-        "unique_visitors": 4370,
+        "page_views": 4875,
+        "visits": 4875,
+        "unique_visitors": 4615,
         "daily": [
           {
             "date": "2026-12-01",
-            "pageViews": 1667
+            "pageViews": 1668
           },
           {
             "date": "2026-12-02",
@@ -3766,11 +3766,11 @@
           },
           {
             "date": "2026-12-04",
-            "pageViews": 643
+            "pageViews": 644
           },
           {
             "date": "2026-12-05",
-            "pageViews": 510
+            "pageViews": 790
           }
         ]
       },
@@ -3839,14 +3839,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 4593
+          "pageViews": 4873
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 765,
+        "page_views": 778,
         "rpm": 0.0
       },
       "yt_total_views": 40,
@@ -3859,7 +3859,7 @@
       "color": "#dc2626",
       "niche": "DIY home repair",
       "rpm_est": "4-8",
-      "articles": 153,
+      "articles": 154,
       "article_titles": [
         "Ai Repair Apps Are Changing How Homeowners Diagnose Problems",
         "Beat The August Lumber Price Hike Before It Hits Your Project",
@@ -3874,13 +3874,13 @@
         "Diy Project Tool Costs Timeline 2026",
         "Home Depot Has A New Ceo What It Means For Diyers",
         "How 2026 Tariffs Are Changing The Math On Summer Diy Projects",
+        "How Much Does Plumbing Cost Per Hour",
         "How Tariffs Are Changing The Math On A Diy Deck This Summer",
         "How To Add Weatherstripping To Lower Energy Bills",
         "How To Adjust Soft Close Cabinet Hinges",
         "How To Clean And Restore Grout",
         "How To Clear A Main Sewer Line Clog Yourself",
-        "How To Cope Inside Corners For Baseboard Trim",
-        "How To Cover A Stain That Bleeds Through Paint"
+        "How To Cope Inside Corners For Baseboard Trim"
       ],
       "videos": [
         {
@@ -3949,9 +3949,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 4483,
-        "visits": 4483,
-        "unique_visitors": 3652,
+        "page_views": 4702,
+        "visits": 4702,
+        "unique_visitors": 3847,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3971,7 +3971,7 @@
           },
           {
             "date": "2026-12-05",
-            "pageViews": 506
+            "pageViews": 725
           }
         ]
       },
@@ -4040,14 +4040,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 4483
+          "pageViews": 4702
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 260,
+        "page_views": 264,
         "rpm": 0.0
       },
       "yt_total_views": 118,
