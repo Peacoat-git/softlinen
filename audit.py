@@ -110,6 +110,24 @@ def check_sitemap_hygiene(domain):
     return (len(locs), dead, redir)
 
 
+def publish_stale_h(slug):
+    # 3/week crons leave up to a 72h gap; GitHub's scheduler also runs these repos up to ~24h late
+    r = requests.get(f"https://raw.githubusercontent.com/peacoat-sites/{slug}/main/.github/workflows/publish.yml",
+                     headers=GH_HEADS, timeout=15)
+    days = set()
+    for dow in re.findall(r"cron:\s*['\"]\S+\s+\S+\s+\S+\s+\S+\s+(\S+)['\"]", r.text if r.ok else ""):
+        if dow == "*":
+            return PUBLISH_STALE_H
+        for part in dow.split(","):
+            a, _, b = part.partition("-")
+            days.update(range(int(a), int(b or a) + 1))
+    if not days:
+        return PUBLISH_STALE_H
+    d = sorted(x % 7 for x in days)
+    gap = max(((d[(i + 1) % len(d)] - d[i]) % 7 or 7) for i in range(len(d)))
+    return max(PUBLISH_STALE_H, gap * 24 + 30)
+
+
 def check_workflow(slug, workflow_file):
     r = requests.get(
         f"https://api.github.com/repos/peacoat-sites/{slug}/actions/workflows/{workflow_file}/runs?per_page=1",
@@ -278,8 +296,8 @@ def main():
             site_issues.append("publish workflow has NEVER RUN")
         elif pub.get("paused"):
             pass
-        elif pub["age_hours"] and pub["age_hours"] > PUBLISH_STALE_H:
-            site_issues.append(f"publish not run in {pub['age_hours']:.0f}h (threshold {PUBLISH_STALE_H}h)")
+        elif pub["age_hours"] and pub["age_hours"] > (lim := publish_stale_h(slug)):
+            site_issues.append(f"publish not run in {pub['age_hours']:.0f}h (threshold {lim}h)")
 
         # Video generation intentionally paused 2026-07 (Shotstack/ElevenLabs cancelled);
         # crons removed from all video.yml. No video alerts until it is re-enabled.
