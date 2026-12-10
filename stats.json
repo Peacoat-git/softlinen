@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09T19:34:53.747203+00:00",
+  "generated_at": "2026-12-10T11:54:00.250668+00:00",
   "period": {
     "start": "2026-12-01",
-    "end": "2026-12-09"
+    "end": "2026-12-10"
   },
   "totals": {
-    "revenue": 7.41,
-    "page_views": 142965,
-    "page_views_alltime": 2756537,
-    "visits": 142965,
-    "articles": 2364,
+    "revenue": 7.75,
+    "page_views": 152893,
+    "page_views_alltime": 2766465,
+    "visits": 152893,
+    "articles": 2373,
     "videos": 172,
     "channels": 14,
-    "yt_views": 2114,
+    "yt_views": 2117,
     "sites": 15
   },
   "adsense_connected": true,
@@ -36,7 +36,7 @@
       "color": "#f59e0b",
       "niche": "Medicare & senior health",
       "rpm_est": "12-18",
-      "articles": 175,
+      "articles": 176,
       "article_titles": [
         "Aco Copay Waivers Original Medicare May Soon Cost Less At The Doctor",
         "Ai Prior Auth In Original Medicare What Wiser Has Done So Far",
@@ -290,9 +290,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 16132,
-        "visits": 16132,
-        "unique_visitors": 10683,
+        "page_views": 17240,
+        "visits": 17240,
+        "unique_visitors": 11464,
         "daily": [
           {
             "date": "2026-12-01",
@@ -328,7 +328,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 854
+            "pageViews": 1058
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 904
           }
         ]
       },
@@ -397,15 +401,15 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 16132
+          "pageViews": 17240
         }
       ],
       "adsense": {
-        "revenue": 7.41,
-        "impressions": 1940,
-        "clicks": 35,
-        "page_views": 631,
-        "rpm": 11.74
+        "revenue": 7.75,
+        "impressions": 2013,
+        "clicks": 37,
+        "page_views": 645,
+        "rpm": 12.02
       },
       "yt_total_views": 23,
       "video_count": 19
@@ -729,7 +733,7 @@
       "cloudflare": {
         "page_views": 0,
         "visits": 0,
-        "unique_visitors": 4311,
+        "unique_visitors": 4975,
         "daily": [
           {
             "date": "2026-12-01",
@@ -765,6 +769,10 @@
           },
           {
             "date": "2026-12-09",
+            "pageViews": 0
+          },
+          {
+            "date": "2026-12-10",
             "pageViews": 0
           }
         ]
@@ -1054,9 +1062,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 18655,
-        "visits": 18655,
-        "unique_visitors": 12231,
+        "page_views": 20021,
+        "visits": 20021,
+        "unique_visitors": 13283,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1092,7 +1100,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 1772
+            "pageViews": 2080
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 1058
           }
         ]
       },
@@ -1161,14 +1173,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 18655
+          "pageViews": 20021
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 435,
+        "page_views": 441,
         "rpm": 0.0
       },
       "yt_total_views": 375,
@@ -1181,7 +1193,7 @@
       "color": "#ef4444",
       "niche": "Personal injury law",
       "rpm_est": "15-25",
-      "articles": 155,
+      "articles": 156,
       "article_titles": [
         "Accident Scene Photos What To Take",
         "Accident With An Uninsured Driver What To Do",
@@ -1325,9 +1337,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 8236,
-        "visits": 8236,
-        "unique_visitors": 4282,
+        "page_views": 8861,
+        "visits": 8861,
+        "unique_visitors": 4606,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1363,7 +1375,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 536
+            "pageViews": 665
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 496
           }
         ]
       },
@@ -1432,7 +1448,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 8236
+          "pageViews": 8861
         }
       ],
       "adsense": {
@@ -1452,7 +1468,7 @@
       "color": "#3b82f6",
       "niche": "Home insurance",
       "rpm_est": "12-20",
-      "articles": 162,
+      "articles": 163,
       "article_titles": [
         "Actual Cash Value Vs Replacement Cost Explained",
         "Additional Living Expenses Coverage",
@@ -1684,9 +1700,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 12753,
-        "visits": 12753,
-        "unique_visitors": 6822,
+        "page_views": 13590,
+        "visits": 13590,
+        "unique_visitors": 7308,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1722,7 +1738,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 998
+            "pageViews": 1171
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 664
           }
         ]
       },
@@ -1791,14 +1811,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 12753
+          "pageViews": 13590
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 273,
+        "page_views": 274,
         "rpm": 0.0
       },
       "yt_total_views": 75,
@@ -1955,9 +1975,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 7153,
-        "visits": 7153,
-        "unique_visitors": 6392,
+        "page_views": 7663,
+        "visits": 7663,
+        "unique_visitors": 6729,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1993,7 +2013,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 737
+            "pageViews": 811
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 436
           }
         ]
       },
@@ -2062,14 +2086,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 7153
+          "pageViews": 7663
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 170,
+        "page_views": 172,
         "rpm": 0.0
       },
       "yt_total_views": 5,
@@ -2082,7 +2106,7 @@
       "color": "#ec4899",
       "niche": "Mental health & therapy",
       "rpm_est": "8-14",
-      "articles": 170,
+      "articles": 171,
       "article_titles": [
         "988 Suicide And Crisis Lifeline How It Works",
         "A Single Dose Lsd Drug Just Beat Every Approved Depression Treatment",
@@ -2194,9 +2218,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 8969,
-        "visits": 8969,
-        "unique_visitors": 7317,
+        "page_views": 9646,
+        "visits": 9646,
+        "unique_visitors": 7950,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2232,7 +2256,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 712
+            "pageViews": 815
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 574
           }
         ]
       },
@@ -2301,14 +2329,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 8969
+          "pageViews": 9646
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 277,
+        "page_views": 285,
         "rpm": 0.0
       },
       "yt_total_views": 15,
@@ -2321,7 +2349,7 @@
       "color": "#f97316",
       "niche": "Pet health & vet care",
       "rpm_est": "6-12",
-      "articles": 168,
+      "articles": 169,
       "article_titles": [
         "A Cheaper Generic For Dogs With Heart Disease Is Now Available",
         "Adequan Canine Recalled Glass Fibers Found In Injection Vials",
@@ -2374,7 +2402,7 @@
           "standard_id": "OiB3Keqih2c",
           "standard_url": "https://www.youtube.com/watch?v=OiB3Keqih2c",
           "shorts_stats": {
-            "views": 108,
+            "views": 109,
             "likes": 1,
             "comments": 0,
             "title": "Why Your Dog's Cough Sounds Like Choking (But Isn't)"
@@ -2385,7 +2413,7 @@
             "comments": 0,
             "title": "Why Your Dog's Cough Sounds Like Choking (But Isn't)"
           },
-          "total_views": 169
+          "total_views": 170
         },
         {
           "shorts_id": "NCQJLVjEERc",
@@ -2455,9 +2483,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 6080,
-        "visits": 6080,
-        "unique_visitors": 14425,
+        "page_views": 6488,
+        "visits": 6488,
+        "unique_visitors": 14993,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2493,7 +2521,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 743
+            "pageViews": 828
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 323
           }
         ]
       },
@@ -2562,17 +2594,17 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 6080
+          "pageViews": 6488
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 879,
+        "page_views": 899,
         "rpm": 0.0
       },
-      "yt_total_views": 207,
+      "yt_total_views": 208,
       "video_count": 10
     },
     {
@@ -2716,9 +2748,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 6840,
-        "visits": 6840,
-        "unique_visitors": 5095,
+        "page_views": 7251,
+        "visits": 7251,
+        "unique_visitors": 5396,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2754,7 +2786,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 317
+            "pageViews": 375
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 353
           }
         ]
       },
@@ -2823,14 +2859,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 6840
+          "pageViews": 7251
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 448,
+        "page_views": 449,
         "rpm": 0.0
       },
       "yt_total_views": 12,
@@ -2843,10 +2879,11 @@
       "color": "#84cc16",
       "niche": "Keto & low-carb diet",
       "rpm_est": "4-8",
-      "articles": 166,
+      "articles": 167,
       "article_titles": [
         "Are Carrots Keto Friendly",
         "Artificial Sweeteners Side Effects",
+        "Best Canned Vegetables For Keto",
         "Best Electrolyte Supplements For Keto Beginners",
         "Best Fats On Keto",
         "Best Keto Bread Brands",
@@ -2863,8 +2900,7 @@
         "Can I Have Milk On Keto Diet",
         "Can Keto Help When Antidepressants Stop Working",
         "Coconut Oil Keto Diet",
-        "Constipation On Keto Remedies",
-        "Cruciferous Vegetables Keto"
+        "Constipation On Keto Remedies"
       ],
       "videos": [
         {
@@ -3065,9 +3101,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 6138,
-        "visits": 6138,
-        "unique_visitors": 7764,
+        "page_views": 6577,
+        "visits": 6577,
+        "unique_visitors": 8152,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3103,7 +3139,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 362
+            "pageViews": 492
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 309
           }
         ]
       },
@@ -3172,14 +3212,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 6138
+          "pageViews": 6577
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 748,
+        "page_views": 772,
         "rpm": 0.0
       },
       "yt_total_views": 13,
@@ -3267,18 +3307,18 @@
           "standard_id": "0ZXQavMDTuk",
           "standard_url": "https://www.youtube.com/watch?v=0ZXQavMDTuk",
           "shorts_stats": {
-            "views": 158,
-            "likes": 0,
+            "views": 159,
+            "likes": 1,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
           "standard_stats": {
-            "views": 239,
+            "views": 240,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
-          "total_views": 397
+          "total_views": 399
         },
         {
           "shorts_id": "I10o8EFJnnw",
@@ -3304,9 +3344,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 6829,
-        "visits": 6829,
-        "unique_visitors": 5234,
+        "page_views": 7146,
+        "visits": 7146,
+        "unique_visitors": 5497,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3342,7 +3382,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 420
+            "pageViews": 446
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 291
           }
         ]
       },
@@ -3411,17 +3455,17 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 6829
+          "pageViews": 7146
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 121,
+        "page_views": 123,
         "rpm": 0.0
       },
-      "yt_total_views": 558,
+      "yt_total_views": 560,
       "video_count": 6
     },
     {
@@ -3565,9 +3609,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 10409,
-        "visits": 10409,
-        "unique_visitors": 34968,
+        "page_views": 11001,
+        "visits": 11001,
+        "unique_visitors": 37234,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3603,7 +3647,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 685
+            "pageViews": 810
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 467
           }
         ]
       },
@@ -3672,14 +3720,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 10409
+          "pageViews": 11001
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 491,
+        "page_views": 505,
         "rpm": 0.0
       },
       "yt_total_views": 73,
@@ -3692,7 +3740,7 @@
       "color": "#7c3aed",
       "niche": "Game development & production",
       "rpm_est": "6-12",
-      "articles": 95,
+      "articles": 97,
       "article_titles": [
         "Agile Game Development What Actually Works In Practice",
         "Asset Management Workflow For Game Studios",
@@ -3708,18 +3756,18 @@
         "Contract Basics For Indie Game Developers",
         "Dependency Mapping In Game Production Explained",
         "Do You Have What It Takes To Be A Game Producer",
+        "Executive Producer Role In Game Studios Explained",
         "First Playable Milestone Checklist For Producers",
         "Game Launch Checklist For Indie Developers",
         "Game Producer Career Path From Associate To Executive",
         "Game Producer Salary Ranges By Studio Size And Role",
-        "Game Producer Vs Film Producer Key Differences",
-        "Game Production Degree Vs Self Taught Path"
+        "Game Producer Vs Film Producer Key Differences"
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 18363,
-        "visits": 18363,
-        "unique_visitors": 13367,
+        "page_views": 19741,
+        "visits": 19741,
+        "unique_visitors": 14535,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3755,7 +3803,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 1573
+            "pageViews": 1810
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 1141
           }
         ]
       },
@@ -3824,14 +3876,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 18363
+          "pageViews": 19741
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1147,
+        "page_views": 1183,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -3844,7 +3896,7 @@
       "color": "#059669",
       "niche": "Senior fitness & health",
       "rpm_est": "5-10",
-      "articles": 151,
+      "articles": 152,
       "article_titles": [
         "10 Minute Exercise Routine For Seniors",
         "A 4 Minute Daily Workout Just Proved It Can Transform Fitness After 65",
@@ -3956,9 +4008,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 7330,
-        "visits": 7330,
-        "unique_visitors": 7642,
+        "page_views": 7791,
+        "visits": 7791,
+        "unique_visitors": 8173,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3994,7 +4046,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 377
+            "pageViews": 492
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 346
           }
         ]
       },
@@ -4063,14 +4119,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 7330
+          "pageViews": 7791
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 952,
+        "page_views": 964,
         "rpm": 0.0
       },
       "yt_total_views": 40,
@@ -4173,9 +4229,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 9078,
-        "visits": 9078,
-        "unique_visitors": 7516,
+        "page_views": 9877,
+        "visits": 9877,
+        "unique_visitors": 8165,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4211,7 +4267,11 @@
           },
           {
             "date": "2026-12-09",
-            "pageViews": 1142
+            "pageViews": 1205
+          },
+          {
+            "date": "2026-12-10",
+            "pageViews": 736
           }
         ]
       },
@@ -4280,14 +4340,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 9078
+          "pageViews": 9877
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 447,
+        "page_views": 448,
         "rpm": 0.0
       },
       "yt_total_views": 119,
