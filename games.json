@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-10T23:43:38.147Z",
+  "updatedAt": "2026-12-12T00:06:07.209Z",
   "games": [
     {
       "name": "Beams",
-      "dailyNumber": 10,
+      "dailyNumber": 12,
       "dailiesBundled": 730,
       "channels": [
         {
           "id": "playgama",
           "status": "in-review",
-          "runwayDays": 720
+          "runwayDays": 718
         },
         {
           "id": "youtube",
           "status": "in-review",
-          "runwayDays": 720
+          "runwayDays": 718
         },
         {
           "id": "crazygames",
           "status": "in-review",
-          "runwayDays": 720
+          "runwayDays": 718
         },
         {
           "id": "reddit",
           "status": "live",
-          "runwayDays": 720
+          "runwayDays": 718
         }
       ],
       "health": "ok",
-      "healthCheckedAt": "2026-12-10T23:43:38.146Z"
+      "healthCheckedAt": "2026-12-12T00:06:07.208Z"
     }
   ]
 }
