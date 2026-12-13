@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-12T12:48:32.589445+00:00",
+  "generated_at": "2026-12-13T07:10:06.892385+00:00",
   "period": {
     "start": "2026-12-01",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "totals": {
-    "revenue": 8.4,
-    "page_views": 204308,
-    "page_views_alltime": 2817880,
-    "visits": 204308,
-    "articles": 2391,
-    "videos": 174,
+    "revenue": 8.64,
+    "page_views": 223689,
+    "page_views_alltime": 2837261,
+    "visits": 223689,
+    "articles": 2397,
+    "videos": 184,
     "channels": 14,
-    "yt_views": 2125,
+    "yt_views": 2126,
     "sites": 15
   },
   "adsense_connected": true,
@@ -36,7 +36,7 @@
       "color": "#f59e0b",
       "niche": "Medicare & senior health",
       "rpm_est": "12-18",
-      "articles": 178,
+      "articles": 179,
       "article_titles": [
         "Aco Copay Waivers Original Medicare May Soon Cost Less At The Doctor",
         "Ai Prior Auth In Original Medicare What Wiser Has Done So Far",
@@ -290,9 +290,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 21654,
-        "visits": 21654,
-        "unique_visitors": 13631,
+        "page_views": 23726,
+        "visits": 23726,
+        "unique_visitors": 14763,
         "daily": [
           {
             "date": "2026-12-01",
@@ -340,7 +340,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 617
+            "pageViews": 2166
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 523
           }
         ]
       },
@@ -409,18 +413,18 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 21654
+          "pageViews": 23726
         }
       ],
       "adsense": {
-        "revenue": 8.4,
-        "impressions": 2181,
-        "clicks": 38,
-        "page_views": 698,
-        "rpm": 12.03
+        "revenue": 8.65,
+        "impressions": 2285,
+        "clicks": 41,
+        "page_views": 723,
+        "rpm": 11.96
       },
       "yt_total_views": 23,
-      "video_count": 19
+      "video_count": 20
     },
     {
       "slug": "solar-planner-guide",
@@ -741,7 +745,7 @@
       "cloudflare": {
         "page_views": 0,
         "visits": 0,
-        "unique_visitors": 6406,
+        "unique_visitors": 6664,
         "daily": [
           {
             "date": "2026-12-01",
@@ -789,6 +793,10 @@
           },
           {
             "date": "2026-12-12",
+            "pageViews": 0
+          },
+          {
+            "date": "2026-12-13",
             "pageViews": 0
           }
         ]
@@ -1078,9 +1086,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 26453,
-        "visits": 26453,
-        "unique_visitors": 15912,
+        "page_views": 28791,
+        "visits": 28791,
+        "unique_visitors": 16644,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1128,7 +1136,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 694
+            "pageViews": 2633
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 399
           }
         ]
       },
@@ -1197,14 +1209,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 26453
+          "pageViews": 28791
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 472,
+        "page_views": 473,
         "rpm": 0.0
       },
       "yt_total_views": 375,
@@ -1217,7 +1229,7 @@
       "color": "#ef4444",
       "niche": "Personal injury law",
       "rpm_est": "15-25",
-      "articles": 158,
+      "articles": 159,
       "article_titles": [
         "Accident Scene Photos What To Take",
         "Accident With An Uninsured Driver What To Do",
@@ -1231,14 +1243,14 @@
         "Broken Bone Injury Settlement Average",
         "Camp Lejeune Claims What Victims Need To Know Right Now",
         "Can I Be Fired For Filing A Workers Comp Claim",
+        "Can I Claim Pain And Suffering In Small Claims Court",
         "Can I Sue Employer Instead Of Workers Comp",
         "Can I Sue Landlord For Lead Poisoning",
         "Can You Get Punitive Damages For Negligence",
         "Car Accident Injury Claim Tips",
         "Car Accident Settlement Amounts By Injury Type",
         "Catastrophic Injury Lawsuit Process",
-        "Chronic Pain After Accident Injury Claim",
-        "Comparative Vs Contributory Negligence States"
+        "Chronic Pain After Accident Injury Claim"
       ],
       "videos": [
         {
@@ -1361,9 +1373,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 13243,
-        "visits": 13243,
-        "unique_visitors": 5478,
+        "page_views": 14471,
+        "visits": 14471,
+        "unique_visitors": 5898,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1411,7 +1423,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 397
+            "pageViews": 1357
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 268
           }
         ]
       },
@@ -1480,7 +1496,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 13243
+          "pageViews": 14471
         }
       ],
       "adsense": {
@@ -1500,7 +1516,7 @@
       "color": "#3b82f6",
       "niche": "Home insurance",
       "rpm_est": "12-20",
-      "articles": 165,
+      "articles": 166,
       "article_titles": [
         "Actual Cash Value Vs Replacement Cost Explained",
         "Additional Living Expenses Coverage",
@@ -1732,9 +1748,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 17997,
-        "visits": 17997,
-        "unique_visitors": 8578,
+        "page_views": 19355,
+        "visits": 19355,
+        "unique_visitors": 9110,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1782,7 +1798,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 530
+            "pageViews": 1440
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 448
           }
         ]
       },
@@ -1817,7 +1837,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 6
+          "pageViews": 7
         }
       ],
       "cf_monthly_views": [
@@ -1851,18 +1871,18 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 17997
+          "pageViews": 19355
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 284,
+        "page_views": 290,
         "rpm": 0.0
       },
       "yt_total_views": 75,
-      "video_count": 17
+      "video_count": 18
     },
     {
       "slug": "mortgage-advisor-guide",
@@ -2015,9 +2035,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 9619,
-        "visits": 9619,
-        "unique_visitors": 7459,
+        "page_views": 10598,
+        "visits": 10598,
+        "unique_visitors": 7734,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2065,7 +2085,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 206
+            "pageViews": 1038
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 147
           }
         ]
       },
@@ -2134,18 +2158,18 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 9619
+          "pageViews": 10598
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 176,
+        "page_views": 179,
         "rpm": 0.0
       },
       "yt_total_views": 5,
-      "video_count": 11
+      "video_count": 12
     },
     {
       "slug": "therapy-finder-guide",
@@ -2154,7 +2178,7 @@
       "color": "#ec4899",
       "niche": "Mental health & therapy",
       "rpm_est": "8-14",
-      "articles": 173,
+      "articles": 174,
       "article_titles": [
         "988 Suicide And Crisis Lifeline How It Works",
         "A Single Dose Lsd Drug Just Beat Every Approved Depression Treatment",
@@ -2168,14 +2192,14 @@
         "Best Therapy Approach For Ptsd",
         "Best Therapy Apps For Daily Mental Health Support",
         "Betterhelp Vs Talkspace Comparison",
+        "Bill Would Widen Medicaid Coverage For Foster Youth Therapy",
         "Bipoc Therapist Directory",
         "Bright Light Therapy Works For Depression Year Round Study Finds",
         "Cbt Vs Dbt Whats The Difference",
         "Cbt Worksheets Explained",
         "Child Therapy Guide For Parents",
         "Co Parenting Therapy",
-        "Cognitive Behavioral Therapy Explained",
-        "Community Mental Health Center Access"
+        "Cognitive Behavioral Therapy Explained"
       ],
       "videos": [
         {
@@ -2266,9 +2290,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 13316,
-        "visits": 13316,
-        "unique_visitors": 9771,
+        "page_views": 14665,
+        "visits": 14665,
+        "unique_visitors": 10431,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2316,7 +2340,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 582
+            "pageViews": 1654
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 277
           }
         ]
       },
@@ -2385,18 +2413,18 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 13316
+          "pageViews": 14665
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 326,
+        "page_views": 332,
         "rpm": 0.0
       },
       "yt_total_views": 15,
-      "video_count": 8
+      "video_count": 9
     },
     {
       "slug": "pet-doctor-guide",
@@ -2539,9 +2567,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 9007,
-        "visits": 9007,
-        "unique_visitors": 17114,
+        "page_views": 10185,
+        "visits": 10185,
+        "unique_visitors": 24800,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2589,7 +2617,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 259
+            "pageViews": 1258
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 179
           }
         ]
       },
@@ -2658,18 +2690,18 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 9007
+          "pageViews": 10185
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1053,
+        "page_views": 1095,
         "rpm": 0.0
       },
       "yt_total_views": 209,
-      "video_count": 10
+      "video_count": 11
     },
     {
       "slug": "small-biz-finance-guide",
@@ -2812,9 +2844,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 10421,
-        "visits": 10421,
-        "unique_visitors": 6480,
+        "page_views": 11480,
+        "visits": 11480,
+        "unique_visitors": 6886,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2862,7 +2894,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 410
+            "pageViews": 1292
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 177
           }
         ]
       },
@@ -2931,18 +2967,18 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 10421
+          "pageViews": 11480
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 509,
+        "page_views": 515,
         "rpm": 0.0
       },
       "yt_total_views": 12,
-      "video_count": 10
+      "video_count": 11
     },
     {
       "slug": "keto-living-guide",
@@ -3173,9 +3209,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 8595,
-        "visits": 8595,
-        "unique_visitors": 9410,
+        "page_views": 9459,
+        "visits": 9459,
+        "unique_visitors": 9928,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3223,7 +3259,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 261
+            "pageViews": 932
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 193
           }
         ]
       },
@@ -3292,18 +3332,18 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 8595
+          "pageViews": 9459
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 815,
+        "page_views": 832,
         "rpm": 0.0
       },
       "yt_total_views": 13,
-      "video_count": 18
+      "video_count": 19
     },
     {
       "slug": "chicken-keeper-guide",
@@ -3393,12 +3433,12 @@
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
           "standard_stats": {
-            "views": 246,
+            "views": 247,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
-          "total_views": 406
+          "total_views": 407
         },
         {
           "shorts_id": "I10o8EFJnnw",
@@ -3424,9 +3464,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 9160,
-        "visits": 9160,
-        "unique_visitors": 6434,
+        "page_views": 10574,
+        "visits": 10574,
+        "unique_visitors": 7120,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3474,7 +3514,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 448
+            "pageViews": 1186
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 676
           }
         ]
       },
@@ -3543,7 +3587,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 9160
+          "pageViews": 10574
         }
       ],
       "adsense": {
@@ -3553,7 +3597,7 @@
         "page_views": 127,
         "rpm": 0.0
       },
-      "yt_total_views": 567,
+      "yt_total_views": 568,
       "video_count": 7
     },
     {
@@ -3697,9 +3741,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 13822,
-        "visits": 13822,
-        "unique_visitors": 42803,
+        "page_views": 14760,
+        "visits": 14760,
+        "unique_visitors": 43784,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3747,7 +3791,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 550
+            "pageViews": 1177
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 311
           }
         ]
       },
@@ -3816,18 +3864,18 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 13822
+          "pageViews": 14760
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 521,
+        "page_views": 532,
         "rpm": 0.0
       },
       "yt_total_views": 73,
-      "video_count": 10
+      "video_count": 11
     },
     {
       "slug": "gamedevproducer",
@@ -3836,7 +3884,7 @@
       "color": "#7c3aed",
       "niche": "Game development & production",
       "rpm_est": "6-12",
-      "articles": 99,
+      "articles": 100,
       "article_titles": [
         "Agile Game Development What Actually Works In Practice",
         "Asset Management Workflow For Game Studios",
@@ -3861,9 +3909,9 @@
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 25049,
-        "visits": 25049,
-        "unique_visitors": 17827,
+        "page_views": 26718,
+        "visits": 26718,
+        "unique_visitors": 18909,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3911,7 +3959,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 769
+            "pageViews": 1935
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 503
           }
         ]
       },
@@ -3946,7 +3998,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 110
+          "pageViews": 125
         }
       ],
       "cf_monthly_views": [
@@ -3980,14 +4032,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 25049
+          "pageViews": 26718
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1365,
+        "page_views": 1410,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -4112,9 +4164,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 12367,
-        "visits": 12367,
-        "unique_visitors": 9854,
+        "page_views": 14189,
+        "visits": 14189,
+        "unique_visitors": 10501,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4162,7 +4214,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 1758
+            "pageViews": 3354
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 226
           }
         ]
       },
@@ -4231,18 +4287,18 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 12367
+          "pageViews": 14189
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1051,
+        "page_views": 1069,
         "rpm": 0.0
       },
       "yt_total_views": 40,
-      "video_count": 6
+      "video_count": 7
     },
     {
       "slug": "fixitrightway",
@@ -4251,7 +4307,7 @@
       "color": "#dc2626",
       "niche": "DIY home repair",
       "rpm_est": "4-8",
-      "articles": 156,
+      "articles": 157,
       "article_titles": [
         "Ai Repair Apps Are Changing How Homeowners Diagnose Problems",
         "Beat The August Lumber Price Hike Before It Hits Your Project",
@@ -4341,9 +4397,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 13605,
-        "visits": 13605,
-        "unique_visitors": 9827,
+        "page_views": 14718,
+        "visits": 14718,
+        "unique_visitors": 10399,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4391,7 +4447,11 @@
           },
           {
             "date": "2026-12-12",
-            "pageViews": 565
+            "pageViews": 1359
+          },
+          {
+            "date": "2026-12-13",
+            "pageViews": 319
           }
         ]
       },
@@ -4460,18 +4520,18 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 13605
+          "pageViews": 14718
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 461,
+        "page_views": 463,
         "rpm": 0.0
       },
       "yt_total_views": 119,
-      "video_count": 4
+      "video_count": 5
     }
   ]
 }
