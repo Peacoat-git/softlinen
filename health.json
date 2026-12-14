@@ -1,11 +1,8 @@
 {
-  "generated_at": "2026-12-14T03:39:43.703199+00:00",
-  "healthy": false,
-  "issue_count": 2,
-  "issues": [
-    "**medicare-starter**: site DOWN \u2014 HTTP 403",
-    "**medicare-starter**: sitemap lists 199 dead URL(s) \u2014 /(403), /how-to-switch-medicare-advantage-plans/(403), /medicare-supplement-guaranteed-issue/(403)"
-  ],
+  "generated_at": "2026-12-14T14:51:59.565082+00:00",
+  "healthy": true,
+  "issue_count": 0,
+  "issues": [],
   "thresholds": {
     "publish_stale_hours": 30,
     "video_stale_hours": 216
@@ -14,28 +11,26 @@
     {
       "slug": "medicare-starter",
       "domain": "medicarestarter.com",
-      "http": 403,
-      "articles": 179,
+      "http": 200,
+      "articles": 180,
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 22.1,
-        "created_at": "2026-12-13T05:35:05Z",
-        "run_url": "https://github.com/peacoat-sites/medicare-starter/actions/runs/49072341659",
+        "age_hours": 9.9,
+        "created_at": "2026-12-14T04:58:31Z",
+        "run_url": "https://github.com/peacoat-sites/medicare-starter/actions/runs/49216000951",
         "paused": false
       },
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3829.3,
+        "age_hours": 3840.5,
         "created_at": "2026-07-07T14:22:47Z",
         "run_url": "https://github.com/peacoat-sites/medicare-starter/actions/runs/28873638141",
         "paused": true
       },
-      "issues": [
-        "site DOWN \u2014 HTTP 403"
-      ],
-      "healthy": false
+      "issues": [],
+      "healthy": true
     },
     {
       "slug": "solar-home-planner",
@@ -45,7 +40,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 39.8,
+        "age_hours": 51.0,
         "created_at": "2026-12-12T11:53:53Z",
         "run_url": "https://github.com/peacoat-sites/solar-home-planner/actions/runs/48971072918",
         "paused": false
@@ -53,7 +48,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3973.3,
+        "age_hours": 3984.5,
         "created_at": "2026-07-01T14:22:13Z",
         "run_url": "https://github.com/peacoat-sites/solar-home-planner/actions/runs/28524566895",
         "paused": true
@@ -69,7 +64,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 1.2,
+        "age_hours": 12.4,
         "created_at": "2026-12-14T02:29:44Z",
         "run_url": "https://github.com/peacoat-sites/injury-victim-guide/actions/runs/49198795473",
         "paused": false
@@ -77,7 +72,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3854.1,
+        "age_hours": 3865.3,
         "created_at": "2026-07-06T13:36:46Z",
         "run_url": "https://github.com/peacoat-sites/injury-victim-guide/actions/runs/28795670303",
         "paused": true
@@ -93,7 +88,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 2.3,
+        "age_hours": 13.5,
         "created_at": "2026-12-14T01:24:14Z",
         "run_url": "https://github.com/peacoat-sites/home-insurance-guide/actions/runs/49191468295",
         "paused": false
@@ -101,7 +96,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3853.3,
+        "age_hours": 3864.5,
         "created_at": "2026-07-06T14:20:49Z",
         "run_url": "https://github.com/peacoat-sites/home-insurance-guide/actions/runs/28798542388",
         "paused": true
@@ -117,7 +112,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 21.5,
+        "age_hours": 32.8,
         "created_at": "2026-12-13T06:06:55Z",
         "run_url": "https://github.com/peacoat-sites/mortgage-advisor-guide/actions/runs/49074998181",
         "paused": false
@@ -125,7 +120,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3852.8,
+        "age_hours": 3864.0,
         "created_at": "2026-07-06T14:50:34Z",
         "run_url": "https://github.com/peacoat-sites/mortgage-advisor-guide/actions/runs/28800529666",
         "paused": true
@@ -137,19 +132,19 @@
       "slug": "therapy-finder-guide",
       "domain": "therapyfinderguide.com",
       "http": 200,
-      "articles": 174,
+      "articles": 175,
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 22.3,
-        "created_at": "2026-12-13T05:20:57Z",
-        "run_url": "https://github.com/peacoat-sites/therapy-finder-guide/actions/runs/49071165587",
+        "age_hours": 10.3,
+        "created_at": "2026-12-14T04:32:18Z",
+        "run_url": "https://github.com/peacoat-sites/therapy-finder-guide/actions/runs/49212998585",
         "paused": false
       },
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3975.2,
+        "age_hours": 3986.4,
         "created_at": "2026-07-01T12:25:43Z",
         "run_url": "https://github.com/peacoat-sites/therapy-finder-guide/actions/runs/28517349780",
         "paused": true
@@ -165,7 +160,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 42.8,
+        "age_hours": 54.0,
         "created_at": "2026-12-12T08:51:08Z",
         "run_url": "https://github.com/peacoat-sites/pet-doctor-guide/actions/runs/48954474438",
         "paused": false
@@ -173,7 +168,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3950.8,
+        "age_hours": 3962.0,
         "created_at": "2026-07-02T12:53:42Z",
         "run_url": "https://github.com/peacoat-sites/pet-doctor-guide/actions/runs/28591546924",
         "paused": true
@@ -189,7 +184,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 18.4,
+        "age_hours": 29.6,
         "created_at": "2026-12-13T09:18:31Z",
         "run_url": "https://github.com/peacoat-sites/small-biz-finance-guide/actions/runs/49091886997",
         "paused": false
@@ -197,7 +192,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3949.6,
+        "age_hours": 3960.8,
         "created_at": "2026-07-02T14:06:46Z",
         "run_url": "https://github.com/peacoat-sites/small-biz-finance-guide/actions/runs/28596358463",
         "paused": true
@@ -213,7 +208,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 45.6,
+        "age_hours": 56.8,
         "created_at": "2026-12-12T06:04:33Z",
         "run_url": "https://github.com/peacoat-sites/keto-living-guide/actions/runs/48939600382",
         "paused": false
@@ -221,7 +216,7 @@
       "video": {
         "status": "completed",
         "conclusion": "failure",
-        "age_hours": 3830.4,
+        "age_hours": 3841.6,
         "created_at": "2026-07-07T13:14:28Z",
         "run_url": "https://github.com/peacoat-sites/keto-living-guide/actions/runs/28868995722",
         "paused": true
@@ -237,7 +232,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 19.9,
+        "age_hours": 31.1,
         "created_at": "2026-12-13T07:47:19Z",
         "run_url": "https://github.com/peacoat-sites/rv-life-guide/actions/runs/49083613084",
         "paused": false
@@ -245,7 +240,7 @@
       "video": {
         "status": "completed",
         "conclusion": "failure",
-        "age_hours": 3831.2,
+        "age_hours": 3842.4,
         "created_at": "2026-07-07T12:29:59Z",
         "run_url": "https://github.com/peacoat-sites/rv-life-guide/actions/runs/28866206557",
         "paused": true
@@ -261,7 +256,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 41.2,
+        "age_hours": 52.4,
         "created_at": "2026-12-12T10:29:49Z",
         "run_url": "https://github.com/peacoat-sites/seniorstrength/actions/runs/48963440564",
         "paused": false
@@ -269,7 +264,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3927.5,
+        "age_hours": 3938.7,
         "created_at": "2026-07-03T12:09:44Z",
         "run_url": "https://github.com/peacoat-sites/seniorstrength/actions/runs/28659622976",
         "paused": true
@@ -285,7 +280,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 53.8,
+        "age_hours": 65.0,
         "created_at": "2026-12-11T21:51:48Z",
         "run_url": "https://github.com/peacoat-sites/chicken-keeper-guide/actions/runs/48883424971",
         "paused": false
@@ -293,7 +288,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3974.1,
+        "age_hours": 3985.3,
         "created_at": "2026-07-01T13:35:00Z",
         "run_url": "https://github.com/peacoat-sites/chicken-keeper-guide/actions/runs/28521541217",
         "paused": true
@@ -309,7 +304,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 28.9,
+        "age_hours": 40.1,
         "created_at": "2026-12-12T22:43:52Z",
         "run_url": "https://github.com/peacoat-sites/fixitrightway/actions/runs/49035996328",
         "paused": false
@@ -317,7 +312,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3926.7,
+        "age_hours": 3937.9,
         "created_at": "2026-07-03T12:57:40Z",
         "run_url": "https://github.com/peacoat-sites/fixitrightway/actions/runs/28662060468",
         "paused": true
@@ -333,7 +328,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3.8,
+        "age_hours": 15.0,
         "created_at": "2026-12-13T23:54:18Z",
         "run_url": "https://github.com/peacoat-sites/gamedevproducer/actions/runs/49181536435",
         "paused": false
@@ -341,7 +336,7 @@
       "video": {
         "status": "completed",
         "conclusion": "failure",
-        "age_hours": 4861.4,
+        "age_hours": 4872.6,
         "created_at": "2026-05-25T14:14:41Z",
         "run_url": "https://github.com/peacoat-sites/gamedevproducer/actions/runs/26404928876",
         "paused": false
@@ -356,7 +351,7 @@
       "workflow": "keto-data.yml",
       "path": "data/keto_foods.json",
       "cadence_days": 30,
-      "age_days": 12.1,
+      "age_days": 12.6,
       "stale": false
     },
     {
@@ -364,7 +359,7 @@
       "workflow": "rates.yml",
       "path": "data/rates.json",
       "cadence_days": 30,
-      "age_days": 1.9,
+      "age_days": 2.4,
       "stale": false
     },
     {
@@ -372,7 +367,7 @@
       "workflow": "rates.yml",
       "path": "data/rates.json",
       "cadence_days": 30,
-      "age_days": 1.9,
+      "age_days": 2.4,
       "stale": false
     },
     {
@@ -380,7 +375,7 @@
       "workflow": "solar-data.yml",
       "path": "data/solar_states.json",
       "cadence_days": 90,
-      "age_days": 10.8,
+      "age_days": 11.3,
       "stale": false
     },
     {
@@ -388,7 +383,7 @@
       "workflow": "eggs.yml",
       "path": "data/eggs.json",
       "cadence_days": 30,
-      "age_days": 8.5,
+      "age_days": 8.9,
       "stale": false
     },
     {
@@ -396,7 +391,7 @@
       "workflow": "steam.yml",
       "path": "data/steam.json",
       "cadence_days": 7,
-      "age_days": 6.2,
+      "age_days": 6.7,
       "stale": false
     },
     {
@@ -404,7 +399,7 @@
       "workflow": "fuel.yml",
       "path": "data/fuel_prices.json",
       "cadence_days": 7,
-      "age_days": 6.1,
+      "age_days": 6.6,
       "stale": false
     }
   ],
@@ -412,805 +407,8 @@
     {
       "slug": "medicare-starter",
       "domain": "medicarestarter.com",
-      "checked": 199,
-      "dead": [
-        {
-          "path": "/",
-          "code": 403
-        },
-        {
-          "path": "/how-to-switch-medicare-advantage-plans/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-supplement-guaranteed-issue/",
-          "code": 403
-        },
-        {
-          "path": "/sanders-and-wyden-outline-phased-path-to-medicare-expansion/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-imaging-coverage-mri-ct-scan/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-for-retirees-with-union-insurance/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-preventive-care-benefits/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-star-rating-system-explained/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-mental-health-coverage/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-abroad-international-travel-coverage/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-drug-formulary-change/",
-          "code": 403
-        },
-        {
-          "path": "/does-medicare-cover-a-hospital-bed-at-home/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-hearing-coverage/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-plans-by-state/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-plans-are-dropping-drug-coverage-in-193-counties/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-d-deductible-2026/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-enrollment-checklist/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-copay-vs-coinsurance/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-coverage-ending-for-300000-legal-immigrants-in-february/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-premium-tax-deduction/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-in-georgia/",
-          "code": 403
-        },
-        {
-          "path": "/aco-copay-waivers-original-medicare-may-soon-cost-less-at-the-doctor/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-annual-notice-of-change-explained/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-coverage-gaps/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-d-drug-prices-drop-for-15-drugs-in-2027/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-hospital-cost-per-day/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-2027-premiums-just-dropped-what-the-new-numbers-mean-for-you/",
-          "code": 403
-        },
-        {
-          "path": "/what-is-the-medicare-part-d-donut-hole-coverage-gap/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-ship-counselors-by-state/",
-          "code": 403
-        },
-        {
-          "path": "/your-part-d-drug-plan-premium-is-about-to-change-in-2027/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-supplement-high-deductible-plan-g/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-prior-authorization/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-extra-benefits/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-in-arizona/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-supplement-rates-by-age/",
-          "code": 403
-        },
-        {
-          "path": "/traditional-medicare-wiser-pilot-is-having-a-rocky-start/",
-          "code": 403
-        },
-        {
-          "path": "/why-medicare-premiums-increase/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-cost-for-chemotherapy/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-b-cuts-proposed-for-2027-what-patients-should-know/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-appeals-process/",
-          "code": 403
-        },
-        {
-          "path": "/total-medicare-costs-per-year-average/",
-          "code": 403
-        },
-        {
-          "path": "/how-to-prepare-for-part-d-open-enrollment-before-october-15/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-for-retirees-moving-to-another-state/",
-          "code": 403
-        },
-        {
-          "path": "/does-medicare-cover-cataract-surgery/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-otc-benefits/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-enrollment-for-federal-employees/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-coverage-for-people-with-disabilities-under-65/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-d-subsidy-ends-what-higher-premiums-mean-for-2027/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-cost-sharing-explained/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-savings-programs-for-low-income-seniors-in-florida/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-vision-coverage-cost/",
-          "code": 403
-        },
-        {
-          "path": "/how-much-does-medicare-cost-per-month/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-in-north-carolina/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-drug-price-negotiation-heads-to-2028-what-beneficiaries-shoul/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-in-pennsylvania/",
-          "code": 403
-        },
-        {
-          "path": "/what-the-2027-medicare-physician-fee-schedule-means-for-patients/",
-          "code": 403
-        },
-        {
-          "path": "/cms-just-proposed-lower-medicare-part-b-pay-rates-for-2027/",
-          "code": 403
-        },
-        {
-          "path": "/original-medicare-now-requires-prior-authorization-in-six-states/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-in-ohio/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-enrollment-period-changes/",
-          "code": 403
-        },
-        {
-          "path": "/medigap-rules-by-state/",
-          "code": 403
-        },
-        {
-          "path": "/how-the-medicare-glp-1-bridge-works-eligibility-copays-and-catches/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-medicaid-coordination-by-state/",
-          "code": 403
-        },
-        {
-          "path": "/how-to-dispute-a-medicare-claim/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-physician-pay-cuts-proposed-for-2027-what-beneficiaries-shoul/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-plan-review-checklist/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-network-restrictions/",
-          "code": 403
-        },
-        {
-          "path": "/cms-proposes-medicare-pay-cuts-for-2027-what-patients-should-know/",
-          "code": 403
-        },
-        {
-          "path": "/glossary/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-home-health-care-cost/",
-          "code": 403
-        },
-        {
-          "path": "/does-medicare-cover-assisted-living/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-glp-1-bridge-who-qualifies-for-the-50-weight-loss-drugs/",
-          "code": 403
-        },
-        {
-          "path": "/can-you-be-denied-medigap-coverage/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-d-creditable-coverage/",
-          "code": 403
-        },
-        {
-          "path": "/cms-proposed-rule-would-cut-hospital-outpatient-costs-for-seniors/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-durable-medical-equipment-coverage/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-plan-exits-are-accelerating-into-2027/",
-          "code": 403
-        },
-        {
-          "path": "/does-medicare-cover-hearing-aids/",
-          "code": 403
-        },
-        {
-          "path": "/what-happens-if-i-miss-my-medicare-enrollment-window/",
-          "code": 403
-        },
-        {
-          "path": "/ai-prior-auth-in-original-medicare-what-wiser-has-done-so-far/",
-          "code": 403
-        },
-        {
-          "path": "/do-i-need-medicare-if-im-still-working/",
-          "code": 403
-        },
-        {
-          "path": "/does-medicare-cover-eye-exams/",
-          "code": 403
-        },
-        {
-          "path": "/can-i-switch-from-medicare-advantage-back-to-original-medicare/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-for-self-employed-people/",
-          "code": 403
-        },
-        {
-          "path": "/your-medicare-advantage-doctor-may-have-just-gone-out-of-network/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-d-donut-hole-2026/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-and-social-security/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-for-disabled-people/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-glp-1-bridge-is-live-what-beneficiaries-must-know-now/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-coinsurance-explained/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-physical-therapy-coverage/",
-          "code": 403
-        },
-        {
-          "path": "/medicares-obesity-drug-breakthrough-launches-july-1-what-seniors-need/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-summary-of-benefits/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-deductible-2026/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-access-model-launches-wearables-and-telehealth-for-chronic-ca/",
-          "code": 403
-        },
-        {
-          "path": "/how-to-lower-medicare-costs/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-glp-1-bridge-starts-july-1-the-50-copay-catch/",
-          "code": 403
-        },
-        {
-          "path": "/best-medicare-plans-in-florida-2026/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-plan-finder-by-zip-code/",
-          "code": 403
-        },
-        {
-          "path": "/traditional-medicare-has-no-spending-cap-a-new-bill-would-change-that/",
-          "code": 403
-        },
-        {
-          "path": "/how-to-compare-medicare-plans-cost/",
-          "code": 403
-        },
-        {
-          "path": "/how-to-choose-a-medicare-part-d-prescription-drug-plan/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-now-covers-weight-loss-drugs-the-glp-1-bridge-explained/",
-          "code": 403
-        },
-        {
-          "path": "/when-to-enroll-in-medicare/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-b-late-enrollment-penalty/",
-          "code": 403
-        },
-        {
-          "path": "/what-the-2026-medicare-trustees-report-means-for-your-benefits/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-as-secondary-insurance/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-vs-medicaid-difference/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-enrollment-if-still-working-at-65/",
-          "code": 403
-        },
-        {
-          "path": "/cms-proposes-making-medicare-drug-price-negotiations-permanent/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-vs-medicare-supplement-total-cost/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-savings-programs/",
-          "code": 403
-        },
-        {
-          "path": "/how-to-sign-up-for-medicare/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-supplement-rate-increases/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-in-florida/",
-          "code": 403
-        },
-        {
-          "path": "/what-the-2026-medicare-trustees-report-means-for-beneficiaries/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-and-health-savings-account-hsa/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-glp-1-bridge-how-to-get-weight-loss-drugs-for-50/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-for-people-still-working-at-65/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-and-cobra/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-glp-1-bridge-what-beneficiaries-need-to-know-before-july-1/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-low-income-subsidy/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-will-cover-weight-loss-drugs-for-50-starting-july-1/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-in-texas/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-in-new-york/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-cost-for-low-income-seniors/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-b-premium/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-enrollment-dates/",
-          "code": 403
-        },
-        {
-          "path": "/irmaa-medicare-calculator/",
-          "code": 403
-        },
-        {
-          "path": "/medigap-plan-comparison/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-plan-quiz/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-enrollment-at-65/",
-          "code": 403
-        },
-        {
-          "path": "/irmaa-medicare-surcharge/",
-          "code": 403
-        },
-        {
-          "path": "/medigap-plan-g-vs-plan-n-comparison/",
-          "code": 403
-        },
-        {
-          "path": "/does-medicare-cover-100-percent/",
-          "code": 403
-        },
-        {
-          "path": "/what-does-medicare-part-a-and-b-cover-for-seniors/",
-          "code": 403
-        },
-        {
-          "path": "/best-medicare-plans-in-california/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-enrollment-deadline/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-extra-help-by-state/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-in-california/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-initial-enrollment-period-when-to-sign-up-at-65/",
-          "code": 403
-        },
-        {
-          "path": "/what-is-a-medigap-plan/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-d-explained/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-special-enrollment-period/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-c-explained/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-d-coverage-gap/",
-          "code": 403
-        },
-        {
-          "path": "/best-medicare-supplement-companies/",
-          "code": 403
-        },
-        {
-          "path": "/medigap-vs-medicare-advantage/",
-          "code": 403
-        },
-        {
-          "path": "/comparing-medicare-part-d-plans/",
-          "code": 403
-        },
-        {
-          "path": "/how-does-medicare-advantage-work/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-out-of-pocket-maximum/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-vs-supplement-cost-comparison/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-hmo-vs-ppo/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-vs-original-medicare/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-dental-coverage/",
-          "code": 403
-        },
-        {
-          "path": "/best-medigap-plans/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-d-premium/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-a-explained/",
-          "code": 403
-        },
-        {
-          "path": "/best-medicare-advantage-plans-by-state/",
-          "code": 403
-        },
-        {
-          "path": "/switching-from-medicare-advantage-to-original-medicare/",
-          "code": 403
-        },
-        {
-          "path": "/best-medicare-part-d-plans/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-and-tricare/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-supplement-plan-g-explained/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-extra-help-program/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-d-late-enrollment-penalty/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-part-b-explained/",
-          "code": 403
-        },
-        {
-          "path": "/medigap-open-enrollment-period/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-and-employer-insurance/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-supplement-plan-n-explained/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-advantage-pros-and-cons/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-drug-coverage-for-insulin/",
-          "code": 403
-        },
-        {
-          "path": "/plan-g-vs-plan-n-medicare-supplement/",
-          "code": 403
-        },
-        {
-          "path": "/how-does-medicare-work/",
-          "code": 403
-        },
-        {
-          "path": "/how-to-choose-medicare-part-d-plan/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-late-enrollment-penalty/",
-          "code": 403
-        },
-        {
-          "path": "/how-much-does-medigap-cost/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-eligibility-requirements/",
-          "code": 403
-        },
-        {
-          "path": "/medigap-plan-g-deductible/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-2000-out-of-pocket-cap-drugs/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-cost-estimator/",
-          "code": 403
-        },
-        {
-          "path": "/what-medicare-does-not-cover/",
-          "code": 403
-        },
-        {
-          "path": "/best-medicare-advantage-plans/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-open-enrollment-period/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-prescription-drug-costs/",
-          "code": 403
-        },
-        {
-          "path": "/what-does-medicare-cover/",
-          "code": 403
-        },
-        {
-          "path": "/when-does-medicare-start/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-annual-enrollment-period-dates/",
-          "code": 403
-        },
-        {
-          "path": "/medicare-costs-by-year/",
-          "code": 403
-        },
-        {
-          "path": "/about/",
-          "code": 403
-        },
-        {
-          "path": "/disclaimer/",
-          "code": 403
-        },
-        {
-          "path": "/dorothy-chen/",
-          "code": 403
-        },
-        {
-          "path": "/editorial-standards/",
-          "code": 403
-        },
-        {
-          "path": "/frank-thompson/",
-          "code": 403
-        },
-        {
-          "path": "/nancy-davis/",
-          "code": 403
-        },
-        {
-          "path": "/privacy/",
-          "code": 403
-        },
-        {
-          "path": "/robert-williams/",
-          "code": 403
-        },
-        {
-          "path": "/susan-park/",
-          "code": 403
-        },
-        {
-          "path": "/terms/",
-          "code": 403
-        },
-        {
-          "path": "/contact/",
-          "code": 403
-        }
-      ],
+      "checked": 200,
+      "dead": [],
       "redir": []
     },
     {
@@ -1244,7 +442,7 @@
     {
       "slug": "therapy-finder-guide",
       "domain": "therapyfinderguide.com",
-      "checked": 129,
+      "checked": 130,
       "dead": [],
       "redir": []
     },
