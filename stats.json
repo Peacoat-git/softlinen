@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T08:13:32.288228+00:00",
+  "generated_at": "2026-12-16T20:31:31.552866+00:00",
   "period": {
     "start": "2026-12-01",
     "end": "2026-12-16"
   },
   "totals": {
-    "revenue": 9.4,
-    "page_views": 279653,
-    "page_views_alltime": 2893225,
-    "visits": 279653,
-    "articles": 2423,
+    "revenue": 9.44,
+    "page_views": 288871,
+    "page_views_alltime": 2902443,
+    "visits": 288871,
+    "articles": 2429,
     "videos": 184,
     "channels": 14,
-    "yt_views": 2137,
+    "yt_views": 2139,
     "sites": 15
   },
   "adsense_connected": true,
@@ -290,9 +290,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 29579,
-        "visits": 29579,
-        "unique_visitors": 17824,
+        "page_views": 30547,
+        "visits": 30547,
+        "unique_visitors": 18268,
         "daily": [
           {
             "date": "2026-12-01",
@@ -356,7 +356,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 245
+            "pageViews": 1213
           }
         ]
       },
@@ -425,15 +425,15 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 29579
+          "pageViews": 30547
         }
       ],
       "adsense": {
-        "revenue": 9.4,
-        "impressions": 2489,
+        "revenue": 9.44,
+        "impressions": 2513,
         "clicks": 43,
-        "page_views": 770,
-        "rpm": 12.21
+        "page_views": 774,
+        "rpm": 12.2
       },
       "yt_total_views": 23,
       "video_count": 20
@@ -757,7 +757,7 @@
       "cloudflare": {
         "page_views": 0,
         "visits": 0,
-        "unique_visitors": 7833,
+        "unique_visitors": 8010,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1110,9 +1110,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 34104,
-        "visits": 34104,
-        "unique_visitors": 19493,
+        "page_views": 34930,
+        "visits": 34930,
+        "unique_visitors": 19931,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1176,7 +1176,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 274
+            "pageViews": 1100
           }
         ]
       },
@@ -1245,14 +1245,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 34104
+          "pageViews": 34930
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 502,
+        "page_views": 510,
         "rpm": 0.0
       },
       "yt_total_views": 375,
@@ -1265,7 +1265,7 @@
       "color": "#ef4444",
       "niche": "Personal injury law",
       "rpm_est": "15-25",
-      "articles": 162,
+      "articles": 163,
       "article_titles": [
         "Accident Scene Photos What To Take",
         "Accident With An Uninsured Driver What To Do",
@@ -1409,9 +1409,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 17524,
-        "visits": 17524,
-        "unique_visitors": 7295,
+        "page_views": 17870,
+        "visits": 17870,
+        "unique_visitors": 7488,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1475,7 +1475,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 137
+            "pageViews": 483
           }
         ]
       },
@@ -1544,14 +1544,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 17524
+          "pageViews": 17870
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 130,
+        "page_views": 132,
         "rpm": 0.0
       },
       "yt_total_views": 36,
@@ -1564,12 +1564,13 @@
       "color": "#3b82f6",
       "niche": "Home insurance",
       "rpm_est": "12-20",
-      "articles": 169,
+      "articles": 170,
       "article_titles": [
         "Actual Cash Value Vs Replacement Cost Explained",
         "Additional Living Expenses Coverage",
         "Am Best Ratings For Insurance",
         "Appraisal Clause Home Insurance",
+        "Are Landlords Legally Required To Have Insurance",
         "Best Homeowners Insurance Companies",
         "Best Homeowners Insurance For Military",
         "Best Homeowners Insurance In Nc",
@@ -1584,8 +1585,7 @@
         "Does Home Insurance Cover A Burst Pipe",
         "Does Home Insurance Cover Appliances",
         "Does Home Insurance Cover Foundation Repair",
-        "Does Home Insurance Cover Mold Removal",
-        "Does Home Insurance Cover Roof Leaks"
+        "Does Home Insurance Cover Mold Removal"
       ],
       "videos": [
         {
@@ -1796,9 +1796,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 24096,
-        "visits": 24096,
-        "unique_visitors": 11071,
+        "page_views": 25246,
+        "visits": 25246,
+        "unique_visitors": 11379,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1862,7 +1862,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 273
+            "pageViews": 1423
           }
         ]
       },
@@ -1931,14 +1931,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 24096
+          "pageViews": 25246
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 302,
+        "page_views": 303,
         "rpm": 0.0
       },
       "yt_total_views": 75,
@@ -2095,9 +2095,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 12803,
-        "visits": 12803,
-        "unique_visitors": 8987,
+        "page_views": 13229,
+        "visits": 13229,
+        "unique_visitors": 9195,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2161,7 +2161,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 87
+            "pageViews": 513
           }
         ]
       },
@@ -2230,14 +2230,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 12803
+          "pageViews": 13229
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 186,
+        "page_views": 187,
         "rpm": 0.0
       },
       "yt_total_views": 5,
@@ -2362,9 +2362,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 18680,
-        "visits": 18680,
-        "unique_visitors": 12519,
+        "page_views": 19315,
+        "visits": 19315,
+        "unique_visitors": 12893,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2428,7 +2428,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 168
+            "pageViews": 803
           }
         ]
       },
@@ -2497,14 +2497,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 18680
+          "pageViews": 19315
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 344,
+        "page_views": 351,
         "rpm": 0.0
       },
       "yt_total_views": 15,
@@ -2651,9 +2651,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 13045,
-        "visits": 13045,
-        "unique_visitors": 29362,
+        "page_views": 13493,
+        "visits": 13493,
+        "unique_visitors": 29804,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2717,7 +2717,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 284
+            "pageViews": 732
           }
         ]
       },
@@ -2786,14 +2786,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 13045
+          "pageViews": 13493
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1264,
+        "page_views": 1291,
         "rpm": 0.0
       },
       "yt_total_views": 212,
@@ -2806,7 +2806,7 @@
       "color": "#14b8a6",
       "niche": "Small business finance",
       "rpm_est": "8-15",
-      "articles": 154,
+      "articles": 155,
       "article_titles": [
         "1099 Nec Form Guide",
         "1099 Vs W2 Explained",
@@ -2940,9 +2940,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 14219,
-        "visits": 14219,
-        "unique_visitors": 8440,
+        "page_views": 14645,
+        "visits": 14645,
+        "unique_visitors": 8609,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3006,7 +3006,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 116
+            "pageViews": 542
           }
         ]
       },
@@ -3075,14 +3075,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 14219
+          "pageViews": 14645
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 605,
+        "page_views": 610,
         "rpm": 0.0
       },
       "yt_total_views": 12,
@@ -3317,9 +3317,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 12325,
-        "visits": 12325,
-        "unique_visitors": 11617,
+        "page_views": 12804,
+        "visits": 12804,
+        "unique_visitors": 11916,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3383,7 +3383,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 281
+            "pageViews": 760
           }
         ]
       },
@@ -3452,14 +3452,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 12325
+          "pageViews": 12804
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 914,
+        "page_views": 946,
         "rpm": 0.0
       },
       "yt_total_views": 13,
@@ -3472,7 +3472,7 @@
       "color": "#a16207",
       "niche": "Backyard chickens & poultry",
       "rpm_est": "3-6",
-      "articles": 173,
+      "articles": 174,
       "article_titles": [
         "Adding Light For Winter Egg Production",
         "Aggressive Chickens",
@@ -3491,9 +3491,9 @@
         "Best Chicken Coop Kits To Buy",
         "Best Egg Incubator",
         "Best Egg Laying Chickens",
+        "Bird Flu Confirmed At Lebanon County Layer Farm",
         "Bird Flu Quarantine Hits Florida What Backyard Keepers Must Know Now",
-        "Blood Spots In Eggs",
-        "Brooder Setup For Chicks"
+        "Blood Spots In Eggs"
       ],
       "videos": [
         {
@@ -3553,12 +3553,12 @@
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
           "standard_stats": {
-            "views": 254,
+            "views": 256,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
-          "total_views": 414
+          "total_views": 416
         },
         {
           "shorts_id": "I10o8EFJnnw",
@@ -3584,9 +3584,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 16736,
-        "visits": 16736,
-        "unique_visitors": 11087,
+        "page_views": 17772,
+        "visits": 17772,
+        "unique_visitors": 11701,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3650,7 +3650,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 801
+            "pageViews": 1837
           }
         ]
       },
@@ -3719,17 +3719,17 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 16736
+          "pageViews": 17772
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 183,
+        "page_views": 185,
         "rpm": 0.0
       },
-      "yt_total_views": 575,
+      "yt_total_views": 577,
       "video_count": 7
     },
     {
@@ -3739,7 +3739,7 @@
       "color": "#0ea5e9",
       "niche": "RV living & travel",
       "rpm_est": "5-10",
-      "articles": 157,
+      "articles": 158,
       "article_titles": [
         "Auto Level Systems Rv",
         "Backing Up Rv Guide",
@@ -3873,9 +3873,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 18105,
-        "visits": 18105,
-        "unique_visitors": 50788,
+        "page_views": 18759,
+        "visits": 18759,
+        "unique_visitors": 51228,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3939,7 +3939,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 304
+            "pageViews": 958
           }
         ]
       },
@@ -4008,14 +4008,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 18105
+          "pageViews": 18759
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 577,
+        "page_views": 586,
         "rpm": 0.0
       },
       "yt_total_views": 73,
@@ -4028,7 +4028,7 @@
       "color": "#7c3aed",
       "niche": "Game development & production",
       "rpm_est": "6-12",
-      "articles": 105,
+      "articles": 106,
       "article_titles": [
         "Agile Game Development What Actually Works In Practice",
         "Asset Management Workflow For Game Studios",
@@ -4053,9 +4053,9 @@
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 33221,
-        "visits": 33221,
-        "unique_visitors": 23189,
+        "page_views": 34128,
+        "visits": 34128,
+        "unique_visitors": 23811,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4119,7 +4119,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 388
+            "pageViews": 1295
           }
         ]
       },
@@ -4188,14 +4188,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 33221
+          "pageViews": 34128
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1596,
+        "page_views": 1625,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -4320,9 +4320,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 16998,
-        "visits": 16998,
-        "unique_visitors": 12744,
+        "page_views": 17613,
+        "visits": 17613,
+        "unique_visitors": 13037,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4386,7 +4386,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 196
+            "pageViews": 811
           }
         ]
       },
@@ -4455,14 +4455,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 16998
+          "pageViews": 17613
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1168,
+        "page_views": 1182,
         "rpm": 0.0
       },
       "yt_total_views": 40,
@@ -4565,9 +4565,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 18218,
-        "visits": 18218,
-        "unique_visitors": 12645,
+        "page_views": 18520,
+        "visits": 18520,
+        "unique_visitors": 12867,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4631,7 +4631,7 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 399
+            "pageViews": 701
           }
         ]
       },
@@ -4700,14 +4700,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 18218
+          "pageViews": 18520
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 476,
+        "page_views": 478,
         "rpm": 0.0
       },
       "yt_total_views": 119,
