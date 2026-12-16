@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:50:20.908693+00:00",
+  "generated_at": "2026-12-16T20:58:21.860765+00:00",
   "healthy": true,
   "issue_count": 0,
   "issues": [],
@@ -12,19 +12,19 @@
       "slug": "medicare-starter",
       "domain": "medicarestarter.com",
       "http": 200,
-      "articles": 181,
+      "articles": 182,
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 18.5,
-        "created_at": "2026-12-15T11:20:54Z",
-        "run_url": "https://github.com/peacoat-sites/medicare-starter/actions/runs/49528255487",
+        "age_hours": 14.0,
+        "created_at": "2026-12-16T06:56:52Z",
+        "run_url": "https://github.com/peacoat-sites/medicare-starter/actions/runs/49739276800",
         "paused": false
       },
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3879.5,
+        "age_hours": 3894.6,
         "created_at": "2026-07-07T14:22:47Z",
         "run_url": "https://github.com/peacoat-sites/medicare-starter/actions/runs/28873638141",
         "paused": true
@@ -40,7 +40,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 13.8,
+        "age_hours": 28.9,
         "created_at": "2026-12-15T16:04:57Z",
         "run_url": "https://github.com/peacoat-sites/solar-home-planner/actions/runs/49584433710",
         "paused": false
@@ -48,7 +48,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 4023.5,
+        "age_hours": 4038.6,
         "created_at": "2026-07-01T14:22:13Z",
         "run_url": "https://github.com/peacoat-sites/solar-home-planner/actions/runs/28524566895",
         "paused": true
@@ -60,19 +60,19 @@
       "slug": "injury-victim-guide",
       "domain": "injuryvictimguide.com",
       "http": 200,
-      "articles": 162,
+      "articles": 163,
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 0.8,
-        "created_at": "2026-12-16T05:03:02Z",
-        "run_url": "https://github.com/peacoat-sites/injury-victim-guide/actions/runs/49723152340",
+        "age_hours": 0.7,
+        "created_at": "2026-12-16T20:18:57Z",
+        "run_url": "https://github.com/peacoat-sites/injury-victim-guide/actions/runs/49895324023",
         "paused": false
       },
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3904.2,
+        "age_hours": 3919.4,
         "created_at": "2026-07-06T13:36:46Z",
         "run_url": "https://github.com/peacoat-sites/injury-victim-guide/actions/runs/28795670303",
         "paused": true
@@ -84,19 +84,19 @@
       "slug": "home-insurance-guide",
       "domain": "homeinsuranceclear.com",
       "http": 200,
-      "articles": 169,
+      "articles": 170,
       "publish": {
         "status": "completed",
         "conclusion": "success",
         "age_hours": 1.3,
-        "created_at": "2026-12-16T04:33:35Z",
-        "run_url": "https://github.com/peacoat-sites/home-insurance-guide/actions/runs/49719212614",
+        "created_at": "2026-12-16T19:40:22Z",
+        "run_url": "https://github.com/peacoat-sites/home-insurance-guide/actions/runs/49887258594",
         "paused": false
       },
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3903.5,
+        "age_hours": 3918.6,
         "created_at": "2026-07-06T14:20:49Z",
         "run_url": "https://github.com/peacoat-sites/home-insurance-guide/actions/runs/28798542388",
         "paused": true
@@ -108,19 +108,19 @@
       "slug": "mortgage-advisor-guide",
       "domain": "mortgageadvisorguide.com",
       "http": 200,
-      "articles": 156,
+      "articles": 157,
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 71.7,
-        "created_at": "2026-12-13T06:06:55Z",
-        "run_url": "https://github.com/peacoat-sites/mortgage-advisor-guide/actions/runs/49074998181",
+        "age_hours": 13.5,
+        "created_at": "2026-12-16T07:31:06Z",
+        "run_url": "https://github.com/peacoat-sites/mortgage-advisor-guide/actions/runs/49744460002",
         "paused": false
       },
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3903.0,
+        "age_hours": 3918.1,
         "created_at": "2026-07-06T14:50:34Z",
         "run_url": "https://github.com/peacoat-sites/mortgage-advisor-guide/actions/runs/28800529666",
         "paused": true
@@ -132,19 +132,19 @@
       "slug": "therapy-finder-guide",
       "domain": "therapyfinderguide.com",
       "http": 200,
-      "articles": 176,
+      "articles": 177,
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 18.9,
-        "created_at": "2026-12-15T10:57:17Z",
-        "run_url": "https://github.com/peacoat-sites/therapy-finder-guide/actions/runs/49524046073",
+        "age_hours": 14.2,
+        "created_at": "2026-12-16T06:45:10Z",
+        "run_url": "https://github.com/peacoat-sites/therapy-finder-guide/actions/runs/49737596398",
         "paused": false
       },
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 4025.4,
+        "age_hours": 4040.5,
         "created_at": "2026-07-01T12:25:43Z",
         "run_url": "https://github.com/peacoat-sites/therapy-finder-guide/actions/runs/28517349780",
         "paused": true
@@ -160,7 +160,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 16.5,
+        "age_hours": 31.6,
         "created_at": "2026-12-15T13:21:22Z",
         "run_url": "https://github.com/peacoat-sites/pet-doctor-guide/actions/runs/49549820768",
         "paused": false
@@ -168,7 +168,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 4000.9,
+        "age_hours": 4016.1,
         "created_at": "2026-07-02T12:53:42Z",
         "run_url": "https://github.com/peacoat-sites/pet-doctor-guide/actions/runs/28591546924",
         "paused": true
@@ -180,19 +180,19 @@
       "slug": "small-biz-finance-guide",
       "domain": "smallbizfinanceguide.com",
       "http": 200,
-      "articles": 154,
+      "articles": 155,
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 68.5,
-        "created_at": "2026-12-13T09:18:31Z",
-        "run_url": "https://github.com/peacoat-sites/small-biz-finance-guide/actions/runs/49091886997",
+        "age_hours": 11.3,
+        "created_at": "2026-12-16T09:38:01Z",
+        "run_url": "https://github.com/peacoat-sites/small-biz-finance-guide/actions/runs/49765962235",
         "paused": false
       },
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3999.7,
+        "age_hours": 4014.9,
         "created_at": "2026-07-02T14:06:46Z",
         "run_url": "https://github.com/peacoat-sites/small-biz-finance-guide/actions/runs/28596358463",
         "paused": true
@@ -208,7 +208,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 19.6,
+        "age_hours": 34.7,
         "created_at": "2026-12-15T10:16:53Z",
         "run_url": "https://github.com/peacoat-sites/keto-living-guide/actions/runs/49516781718",
         "paused": false
@@ -216,7 +216,7 @@
       "video": {
         "status": "completed",
         "conclusion": "failure",
-        "age_hours": 3880.6,
+        "age_hours": 3895.7,
         "created_at": "2026-07-07T13:14:28Z",
         "run_url": "https://github.com/peacoat-sites/keto-living-guide/actions/runs/28868995722",
         "paused": true
@@ -228,19 +228,19 @@
       "slug": "rv-life-guide",
       "domain": "rv-life-guide.com",
       "http": 200,
-      "articles": 157,
+      "articles": 158,
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 70.1,
-        "created_at": "2026-12-13T07:47:19Z",
-        "run_url": "https://github.com/peacoat-sites/rv-life-guide/actions/runs/49083613084",
+        "age_hours": 12.1,
+        "created_at": "2026-12-16T08:51:01Z",
+        "run_url": "https://github.com/peacoat-sites/rv-life-guide/actions/runs/49757434923",
         "paused": false
       },
       "video": {
         "status": "completed",
         "conclusion": "failure",
-        "age_hours": 3881.3,
+        "age_hours": 3896.5,
         "created_at": "2026-07-07T12:29:59Z",
         "run_url": "https://github.com/peacoat-sites/rv-life-guide/actions/runs/28866206557",
         "paused": true
@@ -256,7 +256,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 14.9,
+        "age_hours": 30.0,
         "created_at": "2026-12-15T14:57:07Z",
         "run_url": "https://github.com/peacoat-sites/seniorstrength/actions/runs/49569365091",
         "paused": false
@@ -264,7 +264,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3977.7,
+        "age_hours": 3992.8,
         "created_at": "2026-07-03T12:09:44Z",
         "run_url": "https://github.com/peacoat-sites/seniorstrength/actions/runs/28659622976",
         "paused": true
@@ -276,19 +276,19 @@
       "slug": "chicken-keeper-guide",
       "domain": "chickenkeeperguide.com",
       "http": 200,
-      "articles": 173,
+      "articles": 174,
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 31.6,
-        "created_at": "2026-12-14T22:15:43Z",
-        "run_url": "https://github.com/peacoat-sites/chicken-keeper-guide/actions/runs/49406532110",
+        "age_hours": 5.1,
+        "created_at": "2026-12-16T15:54:08Z",
+        "run_url": "https://github.com/peacoat-sites/chicken-keeper-guide/actions/runs/49838771307",
         "paused": false
       },
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 4024.3,
+        "age_hours": 4039.4,
         "created_at": "2026-07-01T13:35:00Z",
         "run_url": "https://github.com/peacoat-sites/chicken-keeper-guide/actions/runs/28521541217",
         "paused": true
@@ -304,7 +304,7 @@
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3.2,
+        "age_hours": 18.3,
         "created_at": "2026-12-16T02:38:50Z",
         "run_url": "https://github.com/peacoat-sites/fixitrightway/actions/runs/49703326861",
         "paused": false
@@ -312,7 +312,7 @@
       "video": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 3976.9,
+        "age_hours": 3992.0,
         "created_at": "2026-07-03T12:57:40Z",
         "run_url": "https://github.com/peacoat-sites/fixitrightway/actions/runs/28662060468",
         "paused": true
@@ -324,19 +324,19 @@
       "slug": "gamedevproducer",
       "domain": "gamedevproducer.com",
       "http": 200,
-      "articles": 105,
+      "articles": 106,
       "publish": {
         "status": "completed",
         "conclusion": "success",
-        "age_hours": 2.1,
-        "created_at": "2026-12-16T03:47:18Z",
-        "run_url": "https://github.com/peacoat-sites/gamedevproducer/actions/runs/49712894369",
+        "age_hours": 2.0,
+        "created_at": "2026-12-16T18:59:18Z",
+        "run_url": "https://github.com/peacoat-sites/gamedevproducer/actions/runs/49878627334",
         "paused": false
       },
       "video": {
         "status": "completed",
         "conclusion": "failure",
-        "age_hours": 4911.6,
+        "age_hours": 4926.7,
         "created_at": "2026-05-25T14:14:41Z",
         "run_url": "https://github.com/peacoat-sites/gamedevproducer/actions/runs/26404928876",
         "paused": false
@@ -351,7 +351,7 @@
       "workflow": "keto-data.yml",
       "path": "data/keto_foods.json",
       "cadence_days": 30,
-      "age_days": 14.2,
+      "age_days": 14.8,
       "stale": false
     },
     {
@@ -359,7 +359,7 @@
       "workflow": "rates.yml",
       "path": "data/rates.json",
       "cadence_days": 30,
-      "age_days": 4.0,
+      "age_days": 4.7,
       "stale": false
     },
     {
@@ -367,7 +367,7 @@
       "workflow": "rates.yml",
       "path": "data/rates.json",
       "cadence_days": 30,
-      "age_days": 4.0,
+      "age_days": 4.6,
       "stale": false
     },
     {
@@ -375,7 +375,7 @@
       "workflow": "solar-data.yml",
       "path": "data/solar_states.json",
       "cadence_days": 90,
-      "age_days": 12.9,
+      "age_days": 13.5,
       "stale": false
     },
     {
@@ -383,7 +383,7 @@
       "workflow": "eggs.yml",
       "path": "data/eggs.json",
       "cadence_days": 30,
-      "age_days": 10.6,
+      "age_days": 11.2,
       "stale": false
     },
     {
@@ -391,7 +391,7 @@
       "workflow": "steam.yml",
       "path": "data/steam.json",
       "cadence_days": 7,
-      "age_days": 1.0,
+      "age_days": 1.7,
       "stale": false
     },
     {
@@ -399,7 +399,7 @@
       "workflow": "fuel.yml",
       "path": "data/fuel_prices.json",
       "cadence_days": 7,
-      "age_days": 0.9,
+      "age_days": 1.5,
       "stale": false
     }
   ],
@@ -407,7 +407,7 @@
     {
       "slug": "medicare-starter",
       "domain": "medicarestarter.com",
-      "checked": 201,
+      "checked": 202,
       "dead": [],
       "redir": []
     },
@@ -421,28 +421,28 @@
     {
       "slug": "injury-victim-guide",
       "domain": "injuryvictimguide.com",
-      "checked": 179,
+      "checked": 180,
       "dead": [],
       "redir": []
     },
     {
       "slug": "home-insurance-guide",
       "domain": "homeinsuranceclear.com",
-      "checked": 188,
+      "checked": 189,
       "dead": [],
       "redir": []
     },
     {
       "slug": "mortgage-advisor-guide",
       "domain": "mortgageadvisorguide.com",
-      "checked": 100,
+      "checked": 101,
       "dead": [],
       "redir": []
     },
     {
       "slug": "therapy-finder-guide",
       "domain": "therapyfinderguide.com",
-      "checked": 131,
+      "checked": 132,
       "dead": [],
       "redir": []
     },
@@ -456,7 +456,7 @@
     {
       "slug": "small-biz-finance-guide",
       "domain": "smallbizfinanceguide.com",
-      "checked": 97,
+      "checked": 98,
       "dead": [],
       "redir": []
     },
@@ -470,7 +470,7 @@
     {
       "slug": "rv-life-guide",
       "domain": "rv-life-guide.com",
-      "checked": 76,
+      "checked": 77,
       "dead": [],
       "redir": []
     },
@@ -484,7 +484,7 @@
     {
       "slug": "chicken-keeper-guide",
       "domain": "chickenkeeperguide.com",
-      "checked": 93,
+      "checked": 94,
       "dead": [],
       "redir": []
     },
@@ -498,7 +498,7 @@
     {
       "slug": "gamedevproducer",
       "domain": "gamedevproducer.com",
-      "checked": 130,
+      "checked": 131,
       "dead": [],
       "redir": []
     }
