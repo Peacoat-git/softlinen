@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-15T17:25:06.962370+00:00",
+  "generated_at": "2026-12-16T08:13:32.288228+00:00",
   "period": {
     "start": "2026-12-01",
-    "end": "2026-12-15"
+    "end": "2026-12-16"
   },
   "totals": {
-    "revenue": 9.3,
-    "page_views": 268118,
-    "page_views_alltime": 2881690,
-    "visits": 268118,
-    "articles": 2416,
+    "revenue": 9.4,
+    "page_views": 279653,
+    "page_views_alltime": 2893225,
+    "visits": 279653,
+    "articles": 2423,
     "videos": 184,
     "channels": 14,
-    "yt_views": 2136,
+    "yt_views": 2137,
     "sites": 15
   },
   "adsense_connected": true,
@@ -36,7 +36,7 @@
       "color": "#f59e0b",
       "niche": "Medicare & senior health",
       "rpm_est": "12-18",
-      "articles": 181,
+      "articles": 182,
       "article_titles": [
         "Aco Copay Waivers Original Medicare May Soon Cost Less At The Doctor",
         "Ai Prior Auth In Original Medicare What Wiser Has Done So Far",
@@ -290,9 +290,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 28504,
-        "visits": 28504,
-        "unique_visitors": 17306,
+        "page_views": 29579,
+        "visits": 29579,
+        "unique_visitors": 17824,
         "daily": [
           {
             "date": "2026-12-01",
@@ -352,7 +352,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 671
+            "pageViews": 1501
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 245
           }
         ]
       },
@@ -387,7 +391,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 10
+          "pageViews": 12
         }
       ],
       "cf_monthly_views": [
@@ -421,15 +425,15 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 28504
+          "pageViews": 29579
         }
       ],
       "adsense": {
-        "revenue": 9.3,
-        "impressions": 2448,
+        "revenue": 9.4,
+        "impressions": 2489,
         "clicks": 43,
-        "page_views": 764,
-        "rpm": 12.17
+        "page_views": 770,
+        "rpm": 12.21
       },
       "yt_total_views": 23,
       "video_count": 20
@@ -753,7 +757,7 @@
       "cloudflare": {
         "page_views": 0,
         "visits": 0,
-        "unique_visitors": 7637,
+        "unique_visitors": 7833,
         "daily": [
           {
             "date": "2026-12-01",
@@ -813,6 +817,10 @@
           },
           {
             "date": "2026-12-15",
+            "pageViews": 0
+          },
+          {
+            "date": "2026-12-16",
             "pageViews": 0
           }
         ]
@@ -1102,9 +1110,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 33171,
-        "visits": 33171,
-        "unique_visitors": 19023,
+        "page_views": 34104,
+        "visits": 34104,
+        "unique_visitors": 19493,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1164,7 +1172,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 1085
+            "pageViews": 1744
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 274
           }
         ]
       },
@@ -1233,14 +1245,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 33171
+          "pageViews": 34104
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 489,
+        "page_views": 502,
         "rpm": 0.0
       },
       "yt_total_views": 375,
@@ -1253,7 +1265,7 @@
       "color": "#ef4444",
       "niche": "Personal injury law",
       "rpm_est": "15-25",
-      "articles": 161,
+      "articles": 162,
       "article_titles": [
         "Accident Scene Photos What To Take",
         "Accident With An Uninsured Driver What To Do",
@@ -1269,12 +1281,12 @@
         "Can I Be Fired For Filing A Workers Comp Claim",
         "Can I Claim Pain And Suffering In Small Claims Court",
         "Can I Sue Employer Instead Of Workers Comp",
+        "Can I Sue Landlord For Emotional Distress",
         "Can I Sue Landlord For Lead Poisoning",
         "Can You Get Punitive Damages For Negligence",
         "Car Accident Injury Claim Tips",
         "Car Accident Settlement Amounts By Injury Type",
-        "Catastrophic Injury Lawsuit Process",
-        "Chronic Pain After Accident Injury Claim"
+        "Catastrophic Injury Lawsuit Process"
       ],
       "videos": [
         {
@@ -1397,9 +1409,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 17014,
-        "visits": 17014,
-        "unique_visitors": 7019,
+        "page_views": 17524,
+        "visits": 17524,
+        "unique_visitors": 7295,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1459,7 +1471,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 413
+            "pageViews": 786
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 137
           }
         ]
       },
@@ -1528,14 +1544,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 17014
+          "pageViews": 17524
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 129,
+        "page_views": 130,
         "rpm": 0.0
       },
       "yt_total_views": 36,
@@ -1548,7 +1564,7 @@
       "color": "#3b82f6",
       "niche": "Home insurance",
       "rpm_est": "12-20",
-      "articles": 168,
+      "articles": 169,
       "article_titles": [
         "Actual Cash Value Vs Replacement Cost Explained",
         "Additional Living Expenses Coverage",
@@ -1560,6 +1576,7 @@
         "California Fair Plan Rates Jump 298 This Fall",
         "California Just Elected A Single Payer Home Insurance Commissioner",
         "Can Renters Get Earthquake Insurance",
+        "Can Renters Get Flood Insurance",
         "Cheap Homeowners Insurance",
         "Colorados New Wildfire Insurance Law Takes Effect As Fires Burn",
         "Condo Walls In Coverage",
@@ -1568,8 +1585,7 @@
         "Does Home Insurance Cover Appliances",
         "Does Home Insurance Cover Foundation Repair",
         "Does Home Insurance Cover Mold Removal",
-        "Does Home Insurance Cover Roof Leaks",
-        "Does Home Insurance Cover Theft"
+        "Does Home Insurance Cover Roof Leaks"
       ],
       "videos": [
         {
@@ -1780,9 +1796,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 23465,
-        "visits": 23465,
-        "unique_visitors": 10696,
+        "page_views": 24096,
+        "visits": 24096,
+        "unique_visitors": 11071,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1842,7 +1858,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 1061
+            "pageViews": 1419
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 273
           }
         ]
       },
@@ -1877,7 +1897,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 12
+          "pageViews": 13
         }
       ],
       "cf_monthly_views": [
@@ -1911,14 +1931,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 23465
+          "pageViews": 24096
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 301,
+        "page_views": 302,
         "rpm": 0.0
       },
       "yt_total_views": 75,
@@ -1931,7 +1951,7 @@
       "color": "#8b5cf6",
       "niche": "Mortgage & home finance",
       "rpm_est": "10-18",
-      "articles": 156,
+      "articles": 157,
       "article_titles": [
         "15 Year Vs 30 Year Mortgage Pros And Cons",
         "A December Fed Hike Looks Likely What Buyers Should Do Now",
@@ -1940,6 +1960,7 @@
         "Bad Credit Mortgage Refinance",
         "Bank Statement Mortgage Loans",
         "Best Mortgage Lenders For First Time Home Buyers 2026",
+        "Best Mortgage Lenders For Va Loans",
         "Break Even Point Calculator For Refinancing A Home Loan",
         "Bridge Loan For Home Purchase",
         "Builder Rate Buydowns How New Home Buyers Are Beating 7 Rates",
@@ -1951,8 +1972,7 @@
         "Can I Refinance An Fha Loan",
         "Cash Out Refinance Explained",
         "Cash Out Refinance Vs Home Equity Loan Comparison",
-        "Closing Cost Estimator",
-        "Condo Mortgage Requirements"
+        "Closing Cost Estimator"
       ],
       "videos": [
         {
@@ -2075,9 +2095,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 12453,
-        "visits": 12453,
-        "unique_visitors": 8748,
+        "page_views": 12803,
+        "visits": 12803,
+        "unique_visitors": 8987,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2137,7 +2157,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 204
+            "pageViews": 467
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 87
           }
         ]
       },
@@ -2206,14 +2230,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 12453
+          "pageViews": 12803
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 180,
+        "page_views": 186,
         "rpm": 0.0
       },
       "yt_total_views": 5,
@@ -2226,7 +2250,7 @@
       "color": "#ec4899",
       "niche": "Mental health & therapy",
       "rpm_est": "8-14",
-      "articles": 176,
+      "articles": 177,
       "article_titles": [
         "988 Suicide And Crisis Lifeline How It Works",
         "A Single Dose Lsd Drug Just Beat Every Approved Depression Treatment",
@@ -2243,11 +2267,11 @@
         "Bill Would Widen Medicaid Coverage For Foster Youth Therapy",
         "Bipoc Therapist Directory",
         "Bright Light Therapy Works For Depression Year Round Study Finds",
+        "Can Exposure Therapy Make Anxiety Worse",
         "Cbt Vs Dbt Whats The Difference",
         "Cbt Worksheets Explained",
         "Child Therapy Guide For Parents",
-        "Co Parenting Therapy",
-        "Cognitive Behavioral Therapy Explained"
+        "Co Parenting Therapy"
       ],
       "videos": [
         {
@@ -2338,9 +2362,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 18011,
-        "visits": 18011,
-        "unique_visitors": 12095,
+        "page_views": 18680,
+        "visits": 18680,
+        "unique_visitors": 12519,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2400,7 +2424,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 559
+            "pageViews": 1060
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 168
           }
         ]
       },
@@ -2469,14 +2497,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 18011
+          "pageViews": 18680
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 342,
+        "page_views": 344,
         "rpm": 0.0
       },
       "yt_total_views": 15,
@@ -2542,7 +2570,7 @@
           "standard_id": "OiB3Keqih2c",
           "standard_url": "https://www.youtube.com/watch?v=OiB3Keqih2c",
           "shorts_stats": {
-            "views": 111,
+            "views": 112,
             "likes": 1,
             "comments": 0,
             "title": "Why Your Dog's Cough Sounds Like Choking (But Isn't)"
@@ -2553,7 +2581,7 @@
             "comments": 0,
             "title": "Why Your Dog's Cough Sounds Like Choking (But Isn't)"
           },
-          "total_views": 173
+          "total_views": 174
         },
         {
           "shorts_id": "NCQJLVjEERc",
@@ -2623,9 +2651,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 12418,
-        "visits": 12418,
-        "unique_visitors": 28433,
+        "page_views": 13045,
+        "visits": 13045,
+        "unique_visitors": 29362,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2685,7 +2713,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 386
+            "pageViews": 729
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 284
           }
         ]
       },
@@ -2754,17 +2786,17 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 12418
+          "pageViews": 13045
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1230,
+        "page_views": 1264,
         "rpm": 0.0
       },
-      "yt_total_views": 211,
+      "yt_total_views": 212,
       "video_count": 11
     },
     {
@@ -2908,9 +2940,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 13725,
-        "visits": 13725,
-        "unique_visitors": 8176,
+        "page_views": 14219,
+        "visits": 14219,
+        "unique_visitors": 8440,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2970,7 +3002,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 525
+            "pageViews": 903
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 116
           }
         ]
       },
@@ -3039,14 +3075,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 13725
+          "pageViews": 14219
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 593,
+        "page_views": 605,
         "rpm": 0.0
       },
       "yt_total_views": 12,
@@ -3281,9 +3317,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 11540,
-        "visits": 11540,
-        "unique_visitors": 11286,
+        "page_views": 12325,
+        "visits": 12325,
+        "unique_visitors": 11617,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3343,7 +3379,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 504
+            "pageViews": 1008
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 281
           }
         ]
       },
@@ -3412,14 +3452,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 11540
+          "pageViews": 12325
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 894,
+        "page_views": 914,
         "rpm": 0.0
       },
       "yt_total_views": 13,
@@ -3544,9 +3584,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 15155,
-        "visits": 15155,
-        "unique_visitors": 9968,
+        "page_views": 16736,
+        "visits": 16736,
+        "unique_visitors": 11087,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3606,7 +3646,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 1139
+            "pageViews": 1919
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 801
           }
         ]
       },
@@ -3675,14 +3719,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 15155
+          "pageViews": 16736
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 182,
+        "page_views": 183,
         "rpm": 0.0
       },
       "yt_total_views": 575,
@@ -3829,9 +3873,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 17505,
-        "visits": 17505,
-        "unique_visitors": 50074,
+        "page_views": 18105,
+        "visits": 18105,
+        "unique_visitors": 50788,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3891,7 +3935,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 862
+            "pageViews": 1158
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 304
           }
         ]
       },
@@ -3960,14 +4008,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 17505
+          "pageViews": 18105
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 564,
+        "page_views": 577,
         "rpm": 0.0
       },
       "yt_total_views": 73,
@@ -3980,7 +4028,7 @@
       "color": "#7c3aed",
       "niche": "Game development & production",
       "rpm_est": "6-12",
-      "articles": 104,
+      "articles": 105,
       "article_titles": [
         "Agile Game Development What Actually Works In Practice",
         "Asset Management Workflow For Game Studios",
@@ -4005,9 +4053,9 @@
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 31499,
-        "visits": 31499,
-        "unique_visitors": 22421,
+        "page_views": 33221,
+        "visits": 33221,
+        "unique_visitors": 23189,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4067,7 +4115,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 1221
+            "pageViews": 2555
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 388
           }
         ]
       },
@@ -4102,7 +4154,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 147
+          "pageViews": 158
         }
       ],
       "cf_monthly_views": [
@@ -4136,14 +4188,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 31499
+          "pageViews": 33221
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1562,
+        "page_views": 1596,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -4268,9 +4320,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 16504,
-        "visits": 16504,
-        "unique_visitors": 12284,
+        "page_views": 16998,
+        "visits": 16998,
+        "unique_visitors": 12744,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4330,7 +4382,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 548
+            "pageViews": 846
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 196
           }
         ]
       },
@@ -4399,14 +4455,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 16504
+          "pageViews": 16998
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1157,
+        "page_views": 1168,
         "rpm": 0.0
       },
       "yt_total_views": 40,
@@ -4419,7 +4475,7 @@
       "color": "#dc2626",
       "niche": "DIY home repair",
       "rpm_est": "4-8",
-      "articles": 157,
+      "articles": 158,
       "article_titles": [
         "Ai Repair Apps Are Changing How Homeowners Diagnose Problems",
         "Beat The August Lumber Price Hike Before It Hits Your Project",
@@ -4509,9 +4565,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 17154,
-        "visits": 17154,
-        "unique_visitors": 12020,
+        "page_views": 18218,
+        "visits": 18218,
+        "unique_visitors": 12645,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4571,7 +4627,11 @@
           },
           {
             "date": "2026-12-15",
-            "pageViews": 655
+            "pageViews": 1320
+          },
+          {
+            "date": "2026-12-16",
+            "pageViews": 399
           }
         ]
       },
@@ -4640,14 +4700,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 17154
+          "pageViews": 18218
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 475,
+        "page_views": 476,
         "rpm": 0.0
       },
       "yt_total_views": 119,
