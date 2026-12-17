@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T20:31:31.552866+00:00",
+  "generated_at": "2026-12-17T03:46:53.588664+00:00",
   "period": {
     "start": "2026-12-01",
-    "end": "2026-12-16"
+    "end": "2026-12-17"
   },
   "totals": {
-    "revenue": 9.44,
-    "page_views": 288871,
-    "page_views_alltime": 2902443,
-    "visits": 288871,
-    "articles": 2429,
+    "revenue": 9.5,
+    "page_views": 261539,
+    "page_views_alltime": 2905894,
+    "visits": 261539,
+    "articles": 2435,
     "videos": 184,
     "channels": 14,
     "yt_views": 2139,
@@ -36,7 +36,7 @@
       "color": "#f59e0b",
       "niche": "Medicare & senior health",
       "rpm_est": "12-18",
-      "articles": 182,
+      "articles": 183,
       "article_titles": [
         "Aco Copay Waivers Original Medicare May Soon Cost Less At The Doctor",
         "Ai Prior Auth In Original Medicare What Wiser Has Done So Far",
@@ -290,75 +290,10 @@
         }
       ],
       "cloudflare": {
-        "page_views": 30547,
-        "visits": 30547,
-        "unique_visitors": 18268,
-        "daily": [
-          {
-            "date": "2026-12-01",
-            "pageViews": 3373
-          },
-          {
-            "date": "2026-12-02",
-            "pageViews": 1499
-          },
-          {
-            "date": "2026-12-03",
-            "pageViews": 1480
-          },
-          {
-            "date": "2026-12-04",
-            "pageViews": 1252
-          },
-          {
-            "date": "2026-12-05",
-            "pageViews": 1940
-          },
-          {
-            "date": "2026-12-06",
-            "pageViews": 2191
-          },
-          {
-            "date": "2026-12-07",
-            "pageViews": 2120
-          },
-          {
-            "date": "2026-12-08",
-            "pageViews": 1423
-          },
-          {
-            "date": "2026-12-09",
-            "pageViews": 1058
-          },
-          {
-            "date": "2026-12-10",
-            "pageViews": 2425
-          },
-          {
-            "date": "2026-12-11",
-            "pageViews": 2276
-          },
-          {
-            "date": "2026-12-12",
-            "pageViews": 2166
-          },
-          {
-            "date": "2026-12-13",
-            "pageViews": 1918
-          },
-          {
-            "date": "2026-12-14",
-            "pageViews": 2712
-          },
-          {
-            "date": "2026-12-15",
-            "pageViews": 1501
-          },
-          {
-            "date": "2026-12-16",
-            "pageViews": 1213
-          }
-        ]
+        "page_views": 0,
+        "visits": 0,
+        "unique_visitors": 0,
+        "daily": []
       },
       "monthly_views": [
         {
@@ -391,7 +326,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 12
+          "pageViews": 13
         }
       ],
       "cf_monthly_views": [
@@ -425,15 +360,15 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 30547
+          "pageViews": 30783
         }
       ],
       "adsense": {
-        "revenue": 9.44,
-        "impressions": 2513,
+        "revenue": 9.51,
+        "impressions": 2530,
         "clicks": 43,
-        "page_views": 774,
-        "rpm": 12.2
+        "page_views": 777,
+        "rpm": 12.24
       },
       "yt_total_views": 23,
       "video_count": 20
@@ -757,7 +692,7 @@
       "cloudflare": {
         "page_views": 0,
         "visits": 0,
-        "unique_visitors": 8010,
+        "unique_visitors": 8121,
         "daily": [
           {
             "date": "2026-12-01",
@@ -821,6 +756,10 @@
           },
           {
             "date": "2026-12-16",
+            "pageViews": 0
+          },
+          {
+            "date": "2026-12-17",
             "pageViews": 0
           }
         ]
@@ -910,7 +849,7 @@
       "color": "#10b981",
       "niche": "Solar energy",
       "rpm_est": "8-14",
-      "articles": 183,
+      "articles": 184,
       "article_titles": [
         "Apsystems Ez1 Lv Plug In Balcony Solar Arrives In The Us",
         "Balcony Solar Laws Are Going Live What Your State Allows Now",
@@ -1110,9 +1049,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 34930,
-        "visits": 34930,
-        "unique_visitors": 19931,
+        "page_views": 35195,
+        "visits": 35195,
+        "unique_visitors": 20203,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1176,7 +1115,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 1100
+            "pageViews": 1200
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 165
           }
         ]
       },
@@ -1245,7 +1188,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 34930
+          "pageViews": 35195
         }
       ],
       "adsense": {
@@ -1409,9 +1352,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 17870,
-        "visits": 17870,
-        "unique_visitors": 7488,
+        "page_views": 17955,
+        "visits": 17955,
+        "unique_visitors": 7631,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1475,7 +1418,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 483
+            "pageViews": 524
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 44
           }
         ]
       },
@@ -1544,7 +1491,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 17870
+          "pageViews": 17955
         }
       ],
       "adsense": {
@@ -1796,9 +1743,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 25246,
-        "visits": 25246,
-        "unique_visitors": 11379,
+        "page_views": 25446,
+        "visits": 25446,
+        "unique_visitors": 11553,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1862,7 +1809,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 1423
+            "pageViews": 1519
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 104
           }
         ]
       },
@@ -1897,7 +1848,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 13
+          "pageViews": 14
         }
       ],
       "cf_monthly_views": [
@@ -1931,7 +1882,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 25246
+          "pageViews": 25446
         }
       ],
       "adsense": {
@@ -2095,9 +2046,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 13229,
-        "visits": 13229,
-        "unique_visitors": 9195,
+        "page_views": 13310,
+        "visits": 13310,
+        "unique_visitors": 9324,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2161,7 +2112,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 513
+            "pageViews": 555
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 39
           }
         ]
       },
@@ -2230,14 +2185,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 13229
+          "pageViews": 13310
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 187,
+        "page_views": 188,
         "rpm": 0.0
       },
       "yt_total_views": 5,
@@ -2250,7 +2205,7 @@
       "color": "#ec4899",
       "niche": "Mental health & therapy",
       "rpm_est": "8-14",
-      "articles": 177,
+      "articles": 178,
       "article_titles": [
         "988 Suicide And Crisis Lifeline How It Works",
         "A Single Dose Lsd Drug Just Beat Every Approved Depression Treatment",
@@ -2362,9 +2317,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 19315,
-        "visits": 19315,
-        "unique_visitors": 12893,
+        "page_views": 19586,
+        "visits": 19586,
+        "unique_visitors": 13165,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2428,7 +2383,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 803
+            "pageViews": 993
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 81
           }
         ]
       },
@@ -2497,7 +2456,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 19315
+          "pageViews": 19586
         }
       ],
       "adsense": {
@@ -2517,7 +2476,7 @@
       "color": "#f97316",
       "niche": "Pet health & vet care",
       "rpm_est": "6-12",
-      "articles": 171,
+      "articles": 172,
       "article_titles": [
         "A Cheaper Generic For Dogs With Heart Disease Is Now Available",
         "Adequan Canine Recalled Glass Fibers Found In Injection Vials",
@@ -2651,9 +2610,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 13493,
-        "visits": 13493,
-        "unique_visitors": 29804,
+        "page_views": 13779,
+        "visits": 13779,
+        "unique_visitors": 30098,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2717,7 +2676,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 732
+            "pageViews": 841
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 177
           }
         ]
       },
@@ -2786,14 +2749,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 13493
+          "pageViews": 13779
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1291,
+        "page_views": 1307,
         "rpm": 0.0
       },
       "yt_total_views": 212,
@@ -2940,9 +2903,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 14645,
-        "visits": 14645,
-        "unique_visitors": 8609,
+        "page_views": 14704,
+        "visits": 14704,
+        "unique_visitors": 8715,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3006,7 +2969,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 542
+            "pageViews": 571
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 30
           }
         ]
       },
@@ -3075,14 +3042,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 14645
+          "pageViews": 14704
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 610,
+        "page_views": 612,
         "rpm": 0.0
       },
       "yt_total_views": 12,
@@ -3095,9 +3062,10 @@
       "color": "#84cc16",
       "niche": "Keto & low-carb diet",
       "rpm_est": "4-8",
-      "articles": 169,
+      "articles": 170,
       "article_titles": [
         "Are Carrots Keto Friendly",
+        "Artificial Sweeteners And Gut Health",
         "Artificial Sweeteners Side Effects",
         "Best Canned Vegetables For Keto",
         "Best Electrolyte Supplements For Keto Beginners",
@@ -3115,8 +3083,7 @@
         "Can I Have Cream Cheese On Keto",
         "Can I Have Milk On Keto Diet",
         "Can Keto Help When Antidepressants Stop Working",
-        "Coconut Oil Keto Diet",
-        "Constipation On Keto Remedies"
+        "Coconut Oil Keto Diet"
       ],
       "videos": [
         {
@@ -3317,9 +3284,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 12804,
-        "visits": 12804,
-        "unique_visitors": 11916,
+        "page_views": 13025,
+        "visits": 13025,
+        "unique_visitors": 12088,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3383,7 +3350,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 760
+            "pageViews": 866
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 115
           }
         ]
       },
@@ -3452,14 +3423,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 12804
+          "pageViews": 13025
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 946,
+        "page_views": 948,
         "rpm": 0.0
       },
       "yt_total_views": 13,
@@ -3584,9 +3555,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 17772,
-        "visits": 17772,
-        "unique_visitors": 11701,
+        "page_views": 18397,
+        "visits": 18397,
+        "unique_visitors": 12178,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3650,7 +3621,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 1837
+            "pageViews": 2142
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 320
           }
         ]
       },
@@ -3719,7 +3694,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 17772
+          "pageViews": 18397
         }
       ],
       "adsense": {
@@ -3873,9 +3848,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 18759,
-        "visits": 18759,
-        "unique_visitors": 51228,
+        "page_views": 19060,
+        "visits": 19060,
+        "unique_visitors": 51698,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3939,7 +3914,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 958
+            "pageViews": 1166
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 93
           }
         ]
       },
@@ -4008,14 +3987,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 18759
+          "pageViews": 19060
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 586,
+        "page_views": 597,
         "rpm": 0.0
       },
       "yt_total_views": 73,
@@ -4053,9 +4032,9 @@
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 34128,
-        "visits": 34128,
-        "unique_visitors": 23811,
+        "page_views": 34472,
+        "visits": 34472,
+        "unique_visitors": 24223,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4119,7 +4098,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 1295
+            "pageViews": 1468
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 171
           }
         ]
       },
@@ -4154,7 +4137,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 158
+          "pageViews": 169
         }
       ],
       "cf_monthly_views": [
@@ -4188,14 +4171,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 34128
+          "pageViews": 34472
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1625,
+        "page_views": 1643,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -4208,7 +4191,7 @@
       "color": "#059669",
       "niche": "Senior fitness & health",
       "rpm_est": "5-10",
-      "articles": 154,
+      "articles": 155,
       "article_titles": [
         "10 Minute Exercise Routine For Seniors",
         "A 4 Minute Daily Workout Just Proved It Can Transform Fitness After 65",
@@ -4320,9 +4303,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 17613,
-        "visits": 17613,
-        "unique_visitors": 13037,
+        "page_views": 17892,
+        "visits": 17892,
+        "unique_visitors": 13263,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4386,7 +4369,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 811
+            "pageViews": 1003
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 87
           }
         ]
       },
@@ -4455,14 +4442,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 17613
+          "pageViews": 17892
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1182,
+        "page_views": 1190,
         "rpm": 0.0
       },
       "yt_total_views": 40,
@@ -4565,9 +4552,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 18520,
-        "visits": 18520,
-        "unique_visitors": 12867,
+        "page_views": 18718,
+        "visits": 18718,
+        "unique_visitors": 13017,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4631,7 +4618,11 @@
           },
           {
             "date": "2026-12-16",
-            "pageViews": 701
+            "pageViews": 850
+          },
+          {
+            "date": "2026-12-17",
+            "pageViews": 49
           }
         ]
       },
@@ -4700,7 +4691,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 18520
+          "pageViews": 18718
         }
       ],
       "adsense": {
