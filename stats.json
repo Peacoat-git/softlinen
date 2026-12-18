@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-18T17:01:38.976660+00:00",
+  "generated_at": "2026-12-18T21:24:20.148841+00:00",
   "period": {
     "start": "2026-12-01",
     "end": "2026-12-18"
   },
   "totals": {
-    "revenue": 9.76,
-    "page_views": 313968,
-    "page_views_alltime": 2927540,
-    "visits": 313968,
-    "articles": 2445,
+    "revenue": 9.77,
+    "page_views": 316759,
+    "page_views_alltime": 2930331,
+    "visits": 316759,
+    "articles": 2449,
     "videos": 184,
     "channels": 14,
-    "yt_views": 2144,
+    "yt_views": 2145,
     "sites": 15
   },
   "adsense_connected": true,
@@ -36,7 +36,7 @@
       "color": "#f59e0b",
       "niche": "Medicare & senior health",
       "rpm_est": "12-18",
-      "articles": 184,
+      "articles": 185,
       "article_titles": [
         "Aco Copay Waivers Original Medicare May Soon Cost Less At The Doctor",
         "Ai Prior Auth In Original Medicare What Wiser Has Done So Far",
@@ -290,9 +290,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 32924,
-        "visits": 32924,
-        "unique_visitors": 20383,
+        "page_views": 33274,
+        "visits": 33274,
+        "unique_visitors": 20614,
         "daily": [
           {
             "date": "2026-12-01",
@@ -364,7 +364,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 1042
+            "pageViews": 1392
           }
         ]
       },
@@ -433,15 +433,15 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 32924
+          "pageViews": 33274
         }
       ],
       "adsense": {
-        "revenue": 9.76,
-        "impressions": 2585,
+        "revenue": 9.77,
+        "impressions": 2594,
         "clicks": 44,
-        "page_views": 851,
-        "rpm": 11.47
+        "page_views": 855,
+        "rpm": 11.43
       },
       "yt_total_views": 23,
       "video_count": 20
@@ -765,7 +765,7 @@
       "cloudflare": {
         "page_views": 0,
         "visits": 0,
-        "unique_visitors": 8693,
+        "unique_visitors": 8774,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1126,9 +1126,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 37298,
-        "visits": 37298,
-        "unique_visitors": 21619,
+        "page_views": 37489,
+        "visits": 37489,
+        "unique_visitors": 21816,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1200,7 +1200,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 940
+            "pageViews": 1131
           }
         ]
       },
@@ -1269,7 +1269,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 37298
+          "pageViews": 37489
         }
       ],
       "adsense": {
@@ -1433,9 +1433,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 19027,
-        "visits": 19027,
-        "unique_visitors": 8511,
+        "page_views": 19164,
+        "visits": 19164,
+        "unique_visitors": 8596,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1507,7 +1507,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 662
+            "pageViews": 799
           }
         ]
       },
@@ -1576,7 +1576,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 19027
+          "pageViews": 19164
         }
       ],
       "adsense": {
@@ -1828,9 +1828,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 27308,
-        "visits": 27308,
-        "unique_visitors": 12466,
+        "page_views": 27612,
+        "visits": 27612,
+        "unique_visitors": 12569,
         "daily": [
           {
             "date": "2026-12-01",
@@ -1902,7 +1902,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 1205
+            "pageViews": 1509
           }
         ]
       },
@@ -1971,7 +1971,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 27308
+          "pageViews": 27612
         }
       ],
       "adsense": {
@@ -2135,9 +2135,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 13941,
-        "visits": 13941,
-        "unique_visitors": 10229,
+        "page_views": 14182,
+        "visits": 14182,
+        "unique_visitors": 10348,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2209,7 +2209,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 388
+            "pageViews": 629
           }
         ]
       },
@@ -2278,7 +2278,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 13941
+          "pageViews": 14182
         }
       ],
       "adsense": {
@@ -2298,8 +2298,9 @@
       "color": "#ec4899",
       "niche": "Mental health & therapy",
       "rpm_est": "8-14",
-      "articles": 179,
+      "articles": 180,
       "article_titles": [
+        "164 Million Americans Live In Mental Health Shortage Areas",
         "988 Suicide And Crisis Lifeline How It Works",
         "A Single Dose Lsd Drug Just Beat Every Approved Depression Treatment",
         "Acceptance And Commitment Therapy Act",
@@ -2318,8 +2319,7 @@
         "Can Exposure Therapy Make Anxiety Worse",
         "Cbt Vs Dbt Whats The Difference",
         "Cbt Worksheets Explained",
-        "Child Therapy Guide For Parents",
-        "Co Parenting Therapy"
+        "Child Therapy Guide For Parents"
       ],
       "videos": [
         {
@@ -2410,9 +2410,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 20865,
-        "visits": 20865,
-        "unique_visitors": 14258,
+        "page_views": 21028,
+        "visits": 21028,
+        "unique_visitors": 14389,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2484,7 +2484,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 746
+            "pageViews": 909
           }
         ]
       },
@@ -2553,7 +2553,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 20865
+          "pageViews": 21028
         }
       ],
       "adsense": {
@@ -2573,7 +2573,7 @@
       "color": "#f97316",
       "niche": "Pet health & vet care",
       "rpm_est": "6-12",
-      "articles": 172,
+      "articles": 173,
       "article_titles": [
         "A Cheaper Generic For Dogs With Heart Disease Is Now Available",
         "Adequan Canine Recalled Glass Fibers Found In Injection Vials",
@@ -2707,9 +2707,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 14743,
-        "visits": 14743,
-        "unique_visitors": 31385,
+        "page_views": 14881,
+        "visits": 14881,
+        "unique_visitors": 31531,
         "daily": [
           {
             "date": "2026-12-01",
@@ -2781,7 +2781,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 524
+            "pageViews": 662
           }
         ]
       },
@@ -2850,14 +2850,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 14743
+          "pageViews": 14881
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1370,
+        "page_views": 1378,
         "rpm": 0.0
       },
       "yt_total_views": 212,
@@ -3004,9 +3004,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 15495,
-        "visits": 15495,
-        "unique_visitors": 9475,
+        "page_views": 15652,
+        "visits": 15652,
+        "unique_visitors": 9622,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3078,7 +3078,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 549
+            "pageViews": 706
           }
         ]
       },
@@ -3147,7 +3147,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 15495
+          "pageViews": 15652
         }
       ],
       "adsense": {
@@ -3167,7 +3167,7 @@
       "color": "#84cc16",
       "niche": "Keto & low-carb diet",
       "rpm_est": "4-8",
-      "articles": 170,
+      "articles": 171,
       "article_titles": [
         "Are Carrots Keto Friendly",
         "Artificial Sweeteners And Gut Health",
@@ -3181,14 +3181,14 @@
         "Best Keto Snacks To Buy At The Grocery Store",
         "Best Keto Sweeteners",
         "Best Ketone Meter",
+        "Best Low Carb Snacks At Costco",
         "Best Protein Sources Keto",
         "Blood Ketone Levels Chart",
         "Butter On Keto",
         "Can I Have Artificial Sweeteners While Intermittent Fasting",
         "Can I Have Cream Cheese On Keto",
         "Can I Have Milk On Keto Diet",
-        "Can Keto Help When Antidepressants Stop Working",
-        "Coconut Oil Keto Diet"
+        "Can Keto Help When Antidepressants Stop Working"
       ],
       "videos": [
         {
@@ -3389,9 +3389,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 13954,
-        "visits": 13954,
-        "unique_visitors": 12869,
+        "page_views": 14103,
+        "visits": 14103,
+        "unique_visitors": 12971,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3463,7 +3463,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 443
+            "pageViews": 592
           }
         ]
       },
@@ -3532,14 +3532,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 13954
+          "pageViews": 14103
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 972,
+        "page_views": 973,
         "rpm": 0.0
       },
       "yt_total_views": 13,
@@ -3633,12 +3633,12 @@
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
           "standard_stats": {
-            "views": 260,
+            "views": 261,
             "likes": 0,
             "comments": 0,
             "title": "Your Chickens Probably Have Worms (Here's How I Found Out)"
           },
-          "total_views": 421
+          "total_views": 422
         },
         {
           "shorts_id": "I10o8EFJnnw",
@@ -3664,9 +3664,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 21107,
-        "visits": 21107,
-        "unique_visitors": 14033,
+        "page_views": 21276,
+        "visits": 21276,
+        "unique_visitors": 14191,
         "daily": [
           {
             "date": "2026-12-01",
@@ -3738,7 +3738,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 1039
+            "pageViews": 1208
           }
         ]
       },
@@ -3807,7 +3807,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 21107
+          "pageViews": 21276
         }
       ],
       "adsense": {
@@ -3817,7 +3817,7 @@
         "page_views": 187,
         "rpm": 0.0
       },
-      "yt_total_views": 582,
+      "yt_total_views": 583,
       "video_count": 7
     },
     {
@@ -3961,9 +3961,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 20477,
-        "visits": 20477,
-        "unique_visitors": 54279,
+        "page_views": 20704,
+        "visits": 20704,
+        "unique_visitors": 54425,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4035,7 +4035,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 748
+            "pageViews": 975
           }
         ]
       },
@@ -4104,7 +4104,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 20477
+          "pageViews": 20704
         }
       ],
       "adsense": {
@@ -4149,9 +4149,9 @@
       ],
       "videos": [],
       "cloudflare": {
-        "page_views": 37506,
-        "visits": 37506,
-        "unique_visitors": 26316,
+        "page_views": 37775,
+        "visits": 37775,
+        "unique_visitors": 26605,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4223,7 +4223,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 1510
+            "pageViews": 1779
           }
         ]
       },
@@ -4292,14 +4292,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 37506
+          "pageViews": 37775
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1834,
+        "page_views": 1951,
         "rpm": 0.0
       },
       "yt_total_views": 0,
@@ -4424,9 +4424,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 18787,
-        "visits": 18787,
-        "unique_visitors": 14349,
+        "page_views": 18878,
+        "visits": 18878,
+        "unique_visitors": 14550,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4498,7 +4498,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 448
+            "pageViews": 539
           }
         ]
       },
@@ -4567,14 +4567,14 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 18787
+          "pageViews": 18878
         }
       ],
       "adsense": {
         "revenue": 0.0,
         "impressions": 0,
         "clicks": 0,
-        "page_views": 1215,
+        "page_views": 1225,
         "rpm": 0.0
       },
       "yt_total_views": 40,
@@ -4677,9 +4677,9 @@
         }
       ],
       "cloudflare": {
-        "page_views": 20536,
-        "visits": 20536,
-        "unique_visitors": 13754,
+        "page_views": 20741,
+        "visits": 20741,
+        "unique_visitors": 13851,
         "daily": [
           {
             "date": "2026-12-01",
@@ -4751,7 +4751,7 @@
           },
           {
             "date": "2026-12-18",
-            "pageViews": 835
+            "pageViews": 1040
           }
         ]
       },
@@ -4820,7 +4820,7 @@
         },
         {
           "month": "2026-12",
-          "pageViews": 20536
+          "pageViews": 20741
         }
       ],
       "adsense": {
